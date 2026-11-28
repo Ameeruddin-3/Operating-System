@@ -1,0 +1,7893 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 20
+/Kids [ 4 0 R 13 0 R 17 0 R 21 0 R 25 0 R 29 0 R 33 0 R 37 0 R 41 0 R 45 0 R 49 0 R 53 0 R 57 0 R 61 0 R 65 0 R 69 0 R 73 0 R 77 0 R 81 0 R 85 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5416
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 696.9921 cm
+Q
+q
+1 0 0 1 57.02362 670.9921 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 20 Tf 26 TL 130.5942 0 Td (OPERATING SYSTEMS) Tj T* -130.5942 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 640.9921 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL 165.9312 0 Td (ASSIGNMENT 5 \226 CO5) Tj T* -165.9312 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 592.9921 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F2 14 Tf 18 TL 36.83017 0 Td (LINUX, CONTAINERS AND VIRTUALISATION FOR EFFICIENT) Tj T* 157.5 0 Td (OPERATIONS) Tj T* -194.3302 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 554.6457 cm
+Q
+q
+1 0 0 1 70.86614 446.6457 cm
+q
+.866667 .905882 .941176 rg
+n 0 108 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Student Name) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Ameeruddin) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Register Number) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (1911260271) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Course Outcome) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CO5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Assignment Topic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Linux, Containers and Virtualisation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Total Marks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Submission) Tj T* ET
+Q
+Q
+q
+1 0 0 1 160.9055 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Individual practical and design assessment) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 108 m 453.5433 108 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 108 l S
+n 453.5433 0 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 155.9055 0 m 155.9055 108 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 441.6457 cm
+Q
+q
+1 0 0 1 57.02362 381.6457 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 1.599556 Tw (This report addresses the university result-portal case study from Assignment 5. It follows the question order,) Tj T* 0 Tw 1.486489 Tw (including Part A design tasks and Part B implementation tasks. Practical command outputs and measurement) Tj T* 0 Tw .433991 Tw (values shown as examples are illustrative and must be replaced with results collected on the student's own Linux) Tj T* 0 Tw (machine or virtual machine before submission.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 345.6457 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 18 Tm /F2 12 Tf 15 TL (Workflow: Understand ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL ( Design ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL ( Deploy ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL ( Load ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL ( Measure ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL ( Interpret ) Tj /F3 12 Tf 15 TL (\256) Tj /F2 12 Tf 15 TL T* (Decide.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+1.2 w
+n
+155.9055 322.6532 m
+439.3701 322.6532 l
+S
+BT
+/F2-0 11 Tf
+13.2 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 244.7773 304.6532 Tm
+(REPORT ROADMAP) Tj
+T*
+ET
+q
+1 0 0 1 62.3622 284.6532 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 45.8 Tm
+/F1-0 10.2 Tf
+14 TL
+4.663628 Tw
+(Part A\072 Linux system components\054 administration\054 virtualisation\054 containers and cloud) Tj
+T*
+0 Tw
+1.135877 Tw
+(orchestration\056 Part B\072 practical Linux commands\054 scripts\054 container build and validation\056 The) Tj
+T*
+0 Tw
+6.992628 Tw
+(report closes with deployment comparison\054 capacity planning and the production) Tj
+T*
+0 Tw
+(recommendation\056) Tj
+T*
+ET
+Q
+Q
+BT
+/F2-0 10 Tf
+12 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 259.2978 237.6532 Tm
+(DESIGN GOALS) Tj
+T*
+ET
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.2 0.2 0.2 rg
+BT
+1 0 0 1 150.8728 218.6532 Tm
+<417661696c6162696c697479207f205365637572697479207f20506572666f726d616e6365207f204d61696e7461696e6162696c697479207f20436f737420636f6e74726f6c> Tj
+T*
+ET
+BT
+/F2-0 10 Tf
+12 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 241.8028 187.6532 Tm
+(PRACTICAL EVIDENCE) Tj
+T*
+ET
+q
+1 0 0 1 62.3622 167.6532 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 31.8 Tm
+/F1-0 10.2 Tf
+14 TL
+2.722345 Tw
+(Commands\054 screenshots\054 configuration files\054 test results and GitHub evidence should be) Tj
+T*
+0 Tw
+3.658986 Tw
+(collected from the actual environment\056 Sample code and expected outputs are clearly) Tj
+T*
+0 Tw
+(presented as examples\056) Tj
+T*
+ET
+Q
+Q
+BT
+/F2-0 10 Tf
+12 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 244.2978 117.6532 Tm
+(ASSESSMENT FOCUS) Tj
+T*
+ET
+q
+1 0 0 1 62.3622 97.65323 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 17.8 Tm
+/F1-0 10.2 Tf
+14 TL
+2.422325 0 Td
+<436f6e63657074206578706c616e6174696f6e207f2053797374656d2064657369676e207f2050726163746963616c20696d706c656d656e746174696f6e207f2054657374696e67207f204576616c756174696f6e207f2046696e616c> Tj
+T*
+172.1964 0 Td
+(recommendation) Tj
+T*
+-174.6187 0 Td
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Symbol
+/Name /F3
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Contents 14 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 15 0 R
+/F2 8 0 R
+/F2-0 16 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 7520
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (PURPOSE, CASE STUDY AND ASSUMPTIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 719.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .187158 Tw (The assignment studies how a service should be deployed on Linux, virtual machines and containers so it can run) Tj T* 0 Tw -0.047715 Tw (efficiently, scale when demand increases and recover from failures. The case study is a university result portal. For) Tj T* 0 Tw (most of the year it serves a few hundred users daily; on result day, 150,000 students may sign in within two hours.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 672.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .069464 Tw (The current service consists of a Python web application and a database on one physical Linux server. That single) Tj T* 0 Tw .634609 Tw (server is a risk: a hardware failure, application crash, storage issue or overload can make the portal unavailable.) Tj T* 0 Tw (The university has a small private server room and an account with a public cloud provider.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 651.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Goals of the proposed solution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 538.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 108 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Goal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Design response) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Handle peak traffic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Load balancing, replicas, horizontal scaling, cache where suitable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Keep data safe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Database backups, persistent volumes, restricted access) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Reduce downtime) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Health checks, restart policies, redundant instances) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Control costs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Use on-premises resources for steady load and cloud capacity for peak demand) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Secure operations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 112.7165 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Least privilege, firewall, TLS, logs and monitoring) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 108 m 453.5433 108 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 108 l S
+n 453.5433 0 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 107.7165 0 m 107.7165 108 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 533.7008 cm
+Q
+q
+1 0 0 1 57.02362 512.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Assumptions used in this report) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 452.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 1.288308 Tw (The portal is a small Flask-style application with a health endpoint at /health and a listening port of 8000. The) Tj T* 0 Tw 2.828856 Tw (database is treated as a separate stateful service. The sample Docker and Kubernetes files are teaching) Tj T* 0 Tw 1.602029 Tw (configurations, not a production security review. Actual performance depends on hardware, software versions,) Tj T* 0 Tw (network, workload and database design.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 419.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 1.301865 Tw (All sample timings and resource values in later comparison tables are labelled illustrative. The report does not) Tj T* 0 Tw (claim that these measurements were executed on Ameeruddin's device.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 402.7909 m
+544.252 402.7909 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 387.7909 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 366.7909 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(TRAFFIC PATTERN) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 320.7909 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.882397 Tw
+(The daily workload is modest\054 but the result publication event creates a short and predictable peak\056 Capacity) Tj
+T*
+0 Tw
+1.97789 Tw
+(planning should therefore consider both normal traffic and the burst\056 Average traffic alone is not sufficient) Tj
+T*
+0 Tw
+(because many students may refresh the page at the same time\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 301.7909 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SERVICE LEVEL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 255.7909 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.443797 Tw
+(A useful service objective is to keep the portal reachable during the result announcement and to return a clear) Tj
+T*
+0 Tw
+0.732025 Tw
+(message if a downstream service is temporarily unavailable\056 The team should define an acceptable response) Tj
+T*
+0 Tw
+(time\054 error rate and recovery time before selecting infrastructure\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 236.7909 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(RISKS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 190.7909 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.374882 Tw
+(The main risks include a single server failure\054 database overload\054 incorrect deployment\054 exhausted disk space\054) Tj
+T*
+0 Tw
+3.356213 Tw
+(unauthorised access and incomplete backups\056 The architecture addresses these risks through replicas\054) Tj
+T*
+0 Tw
+(monitoring\054 access control\054 capacity testing and recovery procedures\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 171.7909 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 111.7909 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+0.572025 Tw
+(The university should identify the busiest login window\054 expected concurrent sessions and the most frequently) Tj
+T*
+0 Tw
+1.313223 Tw
+(accessed result pages\056 This information helps select realistic test cases\056 The portal should display a helpful) Tj
+T*
+0 Tw
+0.951772 Tw
+(message if it is overloaded\054 rather than allowing repeated refreshes to worsen the incident\056 The team should) Tj
+T*
+0 Tw
+(communicate status through an official channel during an outage\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 92.79087 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 60.79087 cm
+q
+BT
+1 0 0 1 0 18 Tm
+1.468797 Tw
+14 TL
+/F1-0 10 Tf
+0 0 0 rg
+<7f20436f6e6669726d20776f726b6c6f6164207065616b20617373756d7074696f6e732077697468206576656e7420646174612020207f20446566696e6520726573706f6e73652d74696d6520616e64207265636f76657279206f626a656374697665732020207f> Tj
+T*
+0 Tw
+(Document risks and responsible owners) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+15 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 19 0 R
+/F2 8 0 R
+/F2-0 20 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 7624
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 749.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 23 Tm /F2 15 Tf 19 TL (PART A \226 DESIGN | TASK A1: EVALUATE LINUX SYSTEM) Tj T* (COMPONENTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 725.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (A1.1 Linux Architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 665.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 2.559197 Tw (Linux is organised around the kernel and user space. The kernel is the privileged core that controls CPU) Tj T* 0 Tw 1.606895 Tw (scheduling, memory, devices, filesystems, networking and process isolation. System libraries expose standard) Tj T* 0 Tw -0.102589 Tw (interfaces so applications can request operating-system services. The shell interprets commands and scripts, while) Tj T* 0 Tw (utilities provide common administration and processing functions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 569.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 82.8 Tm /F4 7.2 Tf 9 TL (User space) Tj T* (  Applications / Web portal / Database) Tj T* (  Shell \(bash\) + Utilities \(ps, df, awk, grep\)) Tj T* (  Libraries \(glibc, Python runtime\)) Tj T* (             | system calls) Tj T* (Kernel space) Tj T* (  Process scheduler | Memory manager | VFS) Tj T* (  Device drivers   | Network stack   | Security) Tj T* (             |) Tj T* (Hardware: CPU, RAM, disks, NICs) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 548.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Kernel responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 417.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 126 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Component) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Responsibility) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Portal example) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Process management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Create, schedule, terminate processes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Gunicorn worker processes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Memory management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Virtual memory, paging, reclaim) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Application memory and page cache) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (File management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (VFS, filesystems, permissions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Logs, code, database files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Device management) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Drivers and device access) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Disk and network interface) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Networking) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP/IP stack, sockets, routing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (HTTP requests, SSH, database connections) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Credentials, permissions, isolation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277.126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Dedicated portal account and firewall) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 126 m 453.5433 126 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 126 l S
+n 453.5433 0 m 453.5433 126 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 99.2126 0 m 99.2126 126 l S
+n 272.126 0 m 272.126 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 412.7008 cm
+Q
+q
+1 0 0 1 57.02362 366.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .317989 Tw (Evaluation: Linux provides a modular, stable and scriptable platform. Its command-line tools and service manager) Tj T* 0 Tw 2.504785 Tw (support repeatable operations. However, administrators must maintain packages, configure access carefully,) Tj T* 0 Tw (monitor resources and apply security updates.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 345.5424 m
+544.252 345.5424 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 330.5424 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 309.5424 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(PROCESS EXAMPLE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 263.5424 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.599908 Tw
+(A request arrives at the web server\054 which accepts a connection and forwards it to an application worker\056 The) Tj
+T*
+0 Tw
+0.977223 Tw
+(worker executes Python code\054 may access the database\054 then returns a response\056 The kernel schedules the) Tj
+T*
+0 Tw
+(worker\054 manages its memory and handles network and storage operations throughout the request\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 244.5424 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CPU PRESSURE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 198.5424 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.454609 Tw
+(When CPU usage stays high and the run queue grows\054 workers may wait for CPU time\056 Increasing worker) Tj
+T*
+0 Tw
+0.40218 Tw
+(count without understanding the workload can make contention worse\056 Measure CPU utilisation\054 load average\054) Tj
+T*
+0 Tw
+(response time and the number of active workers together\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 179.5424 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(MEMORY PRESSURE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 133.5424 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.685223 Tw
+(If the application allocates more memory than the system can comfortably provide\054 the kernel may reclaim) Tj
+T*
+0 Tw
+0.772739 Tw
+(cache or use swap\056 Heavy swapping can cause slow responses\056 Memory monitoring should include available) Tj
+T*
+0 Tw
+(memory\054 swap activity and the resident memory of application processes\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 114.5424 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 54.54236 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+1.021772 Tw
+(For this workload\054 observe the web server and application workers together\056 A high CPU percentage on one) Tj
+T*
+0 Tw
+0.45989 Tw
+(process may indicate expensive page rendering or inefficient code\056 Memory use should be measured after the) Tj
+T*
+0 Tw
+0.385223 Tw
+(application has warmed up and under concurrent requests\056 Use these observations to select worker count and) Tj
+T*
+0 Tw
+(avoid allocating more workers than the machine can support\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+21 0 obj
+<<
+/Type /Page
+/Contents 22 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 23 0 R
+/F2 8 0 R
+/F2-0 24 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 6857
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A1.2 PROCESS AND MEMORY MANAGEMENT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Linux Completely Fair Scheduler \(CFS\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 684.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL .571908 Tw (The scheduler shares CPU time among runnable tasks. CFS uses virtual runtime to track how much CPU time a) Tj T* 0 Tw .189269 Tw (task has received relative to its weight. A task with lower virtual runtime is generally selected next, helping provide) Tj T* 0 Tw 5.608654 Tw (fair CPU distribution. Modern Linux versions use scheduler improvements beyond the original CFS) Tj T* 0 Tw (implementation, but the fair-scheduling principle remains useful for explaining workload behaviour.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 663.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Portal implications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 617.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.927678 Tw (A burst of web requests creates runnable threads or worker processes. If CPU is saturated, request latency) Tj T* 0 Tw .57989 Tw (increases even if memory and disk are available. CPU monitoring helps distinguish compute pressure from other) Tj T* 0 Tw (bottlenecks.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 596.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Page cache and swapping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 549.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .011936 Tw (The page cache stores recently accessed file data in RAM and can reduce repeated disk reads. Linux may reclaim) Tj T* 0 Tw 1.886565 Tw (cache when applications need memory. Swap provides backing for less-active memory pages, but excessive) Tj T* 0 Tw (swapping causes latency and should not be treated as a substitute for sufficient RAM.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 528.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (proc and sys filesystems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 397.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 126 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Path / command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/proc) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Virtual information about processes and kernel state) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/proc/meminfo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Memory statistics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/proc/cpuinfo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CPU details) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/sys) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Kernel and device configuration information) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (free -h) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Human-readable memory and swap summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (vmstat 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 146.7323 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Periodic process, memory and I/O statistics) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 126 m 453.5433 126 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 126 l S
+n 453.5433 0 m 453.5433 126 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 141.7323 0 m 141.7323 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 392.7008 cm
+Q
+q
+1 0 0 1 57.02362 326.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 55.8 Tm /F4 7.2 Tf 9 TL (# Observe scheduler and memory behaviour) Tj T* (uptime) Tj T* (top) Tj T* (vmstat 1 5) Tj T* (free -h) Tj T* (cat /proc/meminfo | head) Tj T* (ps -eo pid,comm,%cpu,%mem --sort=-%cpu | head) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 293.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL .579256 Tw (Evaluation: page cache improves performance, but memory pressure can cause reclaim and swap activity. For a) Tj T* 0 Tw (high-traffic portal, RAM capacity and application worker count should be sized together.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 269.7723 m
+544.252 269.7723 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 254.7723 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 233.7723 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(FILESYSTEM PRACTICE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 187.7723 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.38589 Tw
+(The filesystem stores program files\054 configuration\054 logs and persistent data\056 These categories should not all be) Tj
+T*
+0 Tw
+-0.062777 Tw
+(treated the same\056 Configuration changes should be reviewed\054 logs should be rotated\054 and database data should) Tj
+T*
+0 Tw
+(be backed up to a separate protected location\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 168.7723 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(MOUNTING AND CAPACITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 122.7723 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.368647 Tw
+(Separate mount points can help isolate capacity problems\056 For example\054 a log partition filling up should not) Tj
+T*
+0 Tw
+2.198196 Tw
+(automatically consume all space needed by the operating system\056 Administrators should check filesystem) Tj
+T*
+0 Tw
+(usage and inode usage\054 and alert before the system reaches a critical threshold\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 103.7723 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(PERMISSIONS CHECK) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 57.77228 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+-0.022603 Tw
+(After a deployment\054 verify the service account can read its configuration and execute the application\054 but cannot) Tj
+T*
+0 Tw
+1.46389 Tw
+(modify system files\056 Avoid broad permissions such as 777\056 Correct ownership and a narrow permission set) Tj
+T*
+0 Tw
+(make accidental and malicious changes less likely\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+23 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+24 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Type /Page
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 27 0 R
+/F2 8 0 R
+/F2-0 28 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 6929
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A1.3 LINUX FILESYSTEM AND PERMISSIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 719.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.714547 Tw (Linux uses a single directory tree rooted at /. The Virtual File System \(VFS\) provides a common interface to) Tj T* 0 Tw 1.005109 Tw (filesystems such as ext4 and XFS. Mount points attach storage into the tree. A server can separate application) Tj T* 0 Tw (files, logs and database data to simplify management and capacity planning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 569.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 144 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 130 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Directory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 130 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Typical purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/etc) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Configuration files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/var/log) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (System and application logs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/var/lib) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Persistent service data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/home) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (User home directories) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/usr) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Installed programs and libraries) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/tmp) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Temporary files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (/proc and /sys) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Virtual kernel and device information) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 144 m 453.5433 144 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 144 l S
+n 453.5433 0 m 453.5433 144 l S
+n 0 126 m 453.5433 126 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 113.3858 0 m 113.3858 144 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 564.2008 cm
+Q
+q
+1 0 0 1 57.02362 543.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Permission model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 496.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .790308 Tw (Each file has an owner, group and permissions for owner, group and others. Read \(r\), write \(w\) and execute \(x\)) Tj T* 0 Tw 1.790489 Tw (permissions are represented by bits. For directories, execute means traversal. The principle of least privilege) Tj T* 0 Tw (means the portal process should not run as root and should have access only to the files it needs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 436.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 46.8 Tm /F4 7.2 Tf 9 TL (# Example ownership and access) Tj T* (sudo groupadd portal) Tj T* (sudo useradd --system --no-create-home --shell /usr/sbin/nologin portal) Tj T* (sudo chown -R portal:portal /opt/result-portal) Tj T* (sudo chmod 750 /opt/result-portal) Tj T* (sudo chmod 640 /opt/result-portal/config.env) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 415.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (sudo and safe administration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 369.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.493156 Tw (sudo permits authorised users to run selected commands with elevated privileges. The sudoers file should be) Tj T* 0 Tw .476553 Tw (edited with visudo to validate syntax. Avoid granting unrestricted root access when a limited administrative role is) Tj T* 0 Tw (sufficient.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 336.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 2.251219 Tw (Evaluation: directory structure, ownership and permissions reduce accidental changes and limit damage if a) Tj T* 0 Tw (service is compromised. Logs and data need appropriate rotation, backup and access control.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 313.5506 m
+544.252 313.5506 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 298.5506 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 277.5506 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(PLATFORM SELECTION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 231.5506 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.643719 Tw
+(A server operating system should be selected based on application compatibility\054 support lifecycle\054 security) Tj
+T*
+0 Tw
+1.542397 Tw
+(updates\054 staff skills\054 operational tools and total cost\056 A minimal Linux installation can reduce the number of) Tj
+T*
+0 Tw
+(installed components\054 but it still needs patching and monitoring\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 212.5506 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(WINDOWS USE CASE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 152.5506 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+5.918334 Tw
+(Windows Server can be a sensible choice when the organisation depends on Active Directory\054) Tj
+T*
+0 Tw
+0.234862 Tw
+(Windows\055specific applications or existing Microsoft administration tools\056 A decision should compare the portal\047s) Tj
+T*
+0 Tw
+1.153453 Tw
+(requirements with the university\047s wider IT environment instead of assuming one operating system is always) Tj
+T*
+0 Tw
+(best) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 133.5506 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(MIGRATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 87.55055 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.769873 Tw
+(If the portal is moved between operating systems\054 test application dependencies\054 service configuration\054 file) Tj
+T*
+0 Tw
+0.572025 Tw
+(permissions\054 TLS setup\054 database connectivity and scheduled jobs\056 A migration plan should include a rollback) Tj
+T*
+0 Tw
+(method and a period of parallel testing\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 68.55055 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+29 0 obj
+<<
+/Type /Page
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 31 0 R
+/F2 8 0 R
+/F2-0 32 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 7696
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A1 \226 ALTERNATIVE: WINDOWS SERVER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 705.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 1.224167 Tw (If the portal were hosted on Windows Server rather than Linux, the base system would generally require more) Tj T* 0 Tw .054025 Tw (memory and disk resources depending on edition, roles and installed features. Windows Server provides graphical) Tj T* 0 Tw 2.030735 Tw (administration, PowerShell automation, Active Directory integration and familiar enterprise management tools.) Tj T* 0 Tw (Linux often offers a leaner server footprint and a broad set of open-source tools.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 581.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 118 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Factor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Linux server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Windows Server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Base resource footprint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Often lower for minimal installations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Often higher, varies by roles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Automation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Shell, systemd, Ansible, Python) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PowerShell, Group Policy, automation tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Licensing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Many distributions have no per-server OS) Tj T* (licence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Licensing and CAL considerations may apply) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Administration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CLI-centric; many GUI options available) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (GUI and PowerShell workflows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Portal hosting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 104.2126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Python, Nginx, Gunicorn supported) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Python/IIS or other supported stack possible) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 118 m 453.5433 118 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 118 l S
+n 453.5433 0 m 453.5433 118 l S
+n 0 100 m 453.5433 100 l S
+n 0 82 m 453.5433 82 l S
+n 0 64 m 453.5433 64 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 99.2126 0 m 99.2126 118 l S
+n 274.9606 0 m 274.9606 118 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 576.7008 cm
+Q
+q
+1 0 0 1 57.02362 555.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Evaluation for this university) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 509.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.23099 Tw (A Linux-based portal is a reasonable choice because Python, Nginx, Docker and Kubernetes tools are well) Tj T* 0 Tw 2.68889 Tw (supported, and a small team can automate routine operations. Windows Server may be appropriate if the) Tj T* 0 Tw (university depends on Windows-specific services or has staff and tooling already standardised on it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 462.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.975739 Tw (The decision should not be based on operating-system popularity alone. The team must compare measured) Tj T* 0 Tw .639834 Tw (memory use, disk I/O, operational skill, support needs, security update process and licence cost for the intended) Tj T* 0 Tw (workload.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 441.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Conclusion for A1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 395.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .465918 Tw (Linux kernel components, scheduling, memory management and the VFS provide the foundations for running the) Tj T* 0 Tw 2.356365 Tw (result portal. The system should be monitored and configured with least privilege. Linux is selected for the) Tj T* 0 Tw (remainder of the design because it aligns with the proposed Python and container stack.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 375.8504 m
+544.252 375.8504 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 360.8504 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 339.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(ACCOUNT MANAGEMENT) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 293.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.90389 Tw
+(Administrators should use named accounts rather than sharing a single root login\056 Access should be granted) Tj
+T*
+0 Tw
+-0.06011 Tw
+(through groups and reviewed when staff roles change\056 Service accounts should have no interactive login unless) Tj
+T*
+0 Tw
+(there is a documented reason) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 274.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SERVICE MANAGEMENT) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 228.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.013432 Tw
+(A service manager keeps track of long\055running applications and can start them at boot\054 restart them after failure) Tj
+T*
+0 Tw
+0.708647 Tw
+(and provide status information\056 Restart policies should be paired with alerting\072 repeated crashes are a fault to) Tj
+T*
+0 Tw
+(investigate\054 not a condition to ignore) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 209.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(LOGGING) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 163.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+2.902556 Tw
+(Logs are useful only when they are readable\054 retained for an appropriate period and protected against) Tj
+T*
+0 Tw
+3.004395 Tw
+(tampering\056 Avoid recording passwords\054 session tokens or unnecessary personal information\056 Central log) Tj
+T*
+0 Tw
+(collection makes it easier to compare events across servers) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 144.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 84.85039 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+0.431772 Tw
+(A deployment runbook should include how to check service status\054 view logs\054 restart safely\054 confirm the health) Tj
+T*
+0 Tw
+-0.051862 Tw
+(endpoint and roll back a failed release\056 New administrators should follow the runbook in a test environment\056 The) Tj
+T*
+0 Tw
+1.403647 Tw
+(team should also document who is permitted to approve changes and who receives alerts during the result) Tj
+T*
+0 Tw
+(announcement\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 65.85039 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+31 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+32 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+33 0 obj
+<<
+/Type /Page
+/Contents 34 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 35 0 R
+/F2 8 0 R
+/F2-0 36 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 6684
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 7) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK A2 \226 DESIGN THE SYSTEM ADMINISTRATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (A2.1 Users, services and logs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 698.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 4.12681 Tw (Use separate administrative and service accounts. The portal should run as a non-login system user.) Tj T* 0 Tw 1.803257 Tw (Administrators should authenticate with individual accounts and SSH keys, and group membership should be) Tj T* 0 Tw (reviewed periodically.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 602.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 90 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Account / group) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Purpose) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (sysadmin) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Authorised server administration through sudo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (portal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Runs application service; no interactive login) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (dbadmin) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Database maintenance access) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (monitor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Read-only monitoring tasks where supported) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 90 m 453.5433 90 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 90 l S
+n 453.5433 0 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 119.0551 0 m 119.0551 90 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 597.2008 cm
+Q
+q
+1 0 0 1 57.02362 576.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Service design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 529.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.938344 Tw (The portal application runs under systemd or in a container. Nginx terminates TLS and proxies traffic to the) Tj T* 0 Tw 1.702156 Tw (application. The database should not be exposed publicly. Services should restart after failure, and their logs) Tj T* 0 Tw (should be collected using journald or a central logging service.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 469.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 46.8 Tm /F4 7.2 Tf 9 TL (# Useful service and log commands) Tj T* (systemctl status nginx) Tj T* (systemctl status result-portal) Tj T* (journalctl -u result-portal --since "1 hour ago") Tj T* (journalctl -u nginx -f) Tj T* (systemctl enable --now nginx) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 448.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Log monitoring) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 402.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .18095 Tw (Monitor application errors, authentication failures, proxy errors, disk capacity, service restarts and unusual request) Tj T* 0 Tw .351256 Tw (rates. Log rotation prevents logs from consuming all available disk space. Retention should match the university's) Tj T* 0 Tw (policy and privacy requirements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 369.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL -0.023666 Tw (Evaluation: dedicated identities and service management improve auditability and reduce risk. Centralised logs are) Tj T* 0 Tw (especially useful when replicas run on multiple servers.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 348.9099 m
+544.252 348.9099 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 333.9099 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 312.9099 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SEGMENTATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 266.9099 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.153647 Tw
+(A reverse proxy is a useful boundary between public traffic and application processes\056 The proxy can terminate) Tj
+T*
+0 Tw
+1.247025 Tw
+(TLS\054 apply request limits\054 forward traffic to healthy backends and produce access logs\056 Backend application) Tj
+T*
+0 Tw
+(ports should not be directly reachable from the public internet) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 247.9099 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(FIREWALL RULE REVIEW) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 201.9099 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.45989 Tw
+(Firewall rules should be reviewed from the perspective of source\054 destination\054 protocol and port\056 The database) Tj
+T*
+0 Tw
+1.053223 Tw
+(port should accept connections only from the application tier\056 Administrative access should be restricted to a) Tj
+T*
+0 Tw
+(trusted network or VPN) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 182.9099 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(AUTOMATION SAFETY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 136.9099 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.574862 Tw
+(Scheduled jobs should use absolute paths\054 explicit environment variables\054 controlled permissions and logging\056) Tj
+T*
+0 Tw
+0.099913 Tw
+(Before scheduling a script\054 test its behaviour on normal and error conditions\056 Ensure a failed job is visible to the) Tj
+T*
+0 Tw
+(administrator) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 117.9099 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 57.90992 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+3.138334 Tw
+(The public\055facing network should expose only the proxy or load balancer\056 Application instances should) Tj
+T*
+0 Tw
+-0.059444 Tw
+(communicate on a private network\054 and database access should be restricted to known application hosts\056 When) Tj
+T*
+0 Tw
+-0.022603 Tw
+(reviewing firewall changes\054 test both the permitted connection and the blocked connection\056 Keep a record of the) Tj
+T*
+0 Tw
+(rule owner and purpose\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+35 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+36 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+37 0 obj
+<<
+/Type /Page
+/Contents 38 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 39 0 R
+/F2 8 0 R
+/F2-0 40 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 7219
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 8) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A2.2 NETWORKING AND A2.3 AUTOMATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Network layout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 622.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 109.8 Tm /F4 7.2 Tf 9 TL (Students) Tj T* (   |) Tj T* ( HTTPS :443) Tj T* (   |) Tj T* ([Firewall / Public Load Balancer]) Tj T* (   |) Tj T* ([Nginx Reverse Proxy]) Tj T* (   |) Tj T* ([Portal App Instances :8000] ---- [Database: private subnet]) Tj T* (   |) Tj T* (Monitoring + log collection) Tj T*  T* (SSH :22 only from admin VPN / trusted IPs) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 576.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.595772 Tw (Use private addresses for application and database instances. DNS points the public portal name to the load) Tj T* 0 Tw .224065 Tw (balancer. Nginx forwards requests to application instances. Firewall rules allow public HTTPS, administrative SSH) Tj T* 0 Tw (only from a trusted network, and database traffic only from the application tier.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 462.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 108 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Port) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Protocol) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Allowed source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Reason) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (22) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Admin VPN / trusted IP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (SSH administration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Public) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Redirect to HTTPS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (443) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Public) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Secure portal traffic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (8000) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Proxy / internal network only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Application backend) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (DB port) Tj T* ET
+Q
+Q
+q
+1 0 0 1 84.37008 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (TCP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 163.7402 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Application subnet only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 339.4882 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Database access) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 108 m 453.5433 108 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 108 l S
+n 453.5433 0 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 79.37008 0 m 79.37008 108 l S
+n 158.7402 0 m 158.7402 108 l S
+n 334.4882 0 m 334.4882 108 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 457.2008 cm
+Q
+q
+1 0 0 1 57.02362 436.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Automation plan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 389.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .153023 Tw (Automate repeatable tasks such as package updates, backups, log rotation, disk alerts, service health checks and) Tj T* 0 Tw .303719 Tw (deployment. Cron is suitable for simple periodic scripts; systemd timers and configuration-management tools offer) Tj T* 0 Tw (more structured approaches.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 365.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 10.8 Tm /F4 7.2 Tf 9 TL (# Example cron entry: run a maintenance script hourly) Tj T* (0 * * * * /usr/local/sbin/portal-maintenance.sh >> /var/log/portal-maintenance.log 2>&1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 332.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 1.381154 Tw (Evaluation: network segmentation and key-based SSH reduce attack surface. Automation lowers manual effort) Tj T* 0 Tw (and helps maintain consistent configuration across servers.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 308.4992 m
+544.252 308.4992 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 293.4992 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 272.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CONFIGURATION DRIFT) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 226.4992 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.75789 Tw
+(When multiple servers are configured manually\054 they can gradually become different\056 One server may have a) Tj
+T*
+0 Tw
+2.333432 Tw
+(package version or firewall rule that others do not\056 Automation helps define a desired state and apply it) Tj
+T*
+0 Tw
+(consistently across the fleet) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 207.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(IDEMPOTENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 161.4992 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+2.606556 Tw
+(An idempotent task can be run repeatedly without creating unwanted changes after the desired state is) Tj
+T*
+0 Tw
+0.87295 Tw
+(reached\056 This is important for configuration management because rerunning a playbook should safely correct) Tj
+T*
+0 Tw
+(drift rather than duplicate settings) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 142.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(VERSION CONTROL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 96.49921 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+-0.020097 Tw
+(Store scripts and playbooks in Git\056 Review changes before applying them\054 test in a staging environment and tag) Tj
+T*
+0 Tw
+1.564168 Tw
+(known\055good versions\056 Version control also provides a history that helps investigate what changed when an) Tj
+T*
+0 Tw
+(incident begins) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 77.49921 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+39 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+40 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+41 0 obj
+<<
+/Type /Page
+/Contents 42 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 43 0 R
+/F2 8 0 R
+/F2-0 44 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 6099
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 177.0578 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 9) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A2 \226 ALTERNATIVE: ANSIBLE CONFIGURATION MANAGEMENT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 719.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.69849 Tw (If hand-written shell scripts were used to configure every server, each administrator might perform steps in a) Tj T* 0 Tw 3.672168 Tw (different order or forget a setting. Ansible uses declarative playbooks and inventory to apply consistent) Tj T* 0 Tw (configuration to multiple machines.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 542.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 163.8 Tm /F4 7.2 Tf 9 TL (# Example inventory) Tj T* ([portal]) Tj T* (portal01 ansible_host=10.20.1.11) Tj T* (portal02 ansible_host=10.20.1.12) Tj T* (portal03 ansible_host=10.20.1.13) Tj T*  T* (# Conceptual playbook excerpt) Tj T* (- hosts: portal) Tj T* (  become: true) Tj T* (  tasks:) Tj T* (    - name: Install Nginx) Tj T* (      package:) Tj T* (        name: nginx) Tj T* (        state: present) Tj T* (    - name: Ensure Nginx is running) Tj T* (      service:) Tj T* (        name: nginx) Tj T* (        state: started) Tj T* (        enabled: true) Tj T* ET
+Q
+q
+1 0 0 1 70.86614 444.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 92 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 78 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Approach) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 78 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (One server) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 78 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Twenty servers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Manual shell commands) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Fast initially, easy to forget steps) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (High repetition; drift likely) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Reusable shell scripts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Repeatable if carefully maintained) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Requires inventory, error handling and) Tj T* (coordination) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Ansible) Tj T* ET
+Q
+Q
+q
+1 0 0 1 107.0472 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Playbook can be reused) Tj T* ET
+Q
+Q
+q
+1 0 0 1 282.7953 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Runs against inventory; idempotent tasks) Tj T* (reduce drift) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 92 m 453.5433 92 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 92 l S
+n 453.5433 0 m 453.5433 92 l S
+n 0 74 m 453.5433 74 l S
+n 0 56 m 453.5433 56 l S
+n 0 28 m 453.5433 28 l S
+n 102.0472 0 m 102.0472 92 l S
+n 277.7953 0 m 277.7953 92 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 439.2008 cm
+Q
+q
+1 0 0 1 57.02362 392.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.681272 Tw (Ansible's initial learning and playbook development take time, but that effort is amortised as the server count) Tj T* 0 Tw .97174 Tw (grows. It can report failures and apply configuration consistently. Shell scripts remain useful for small tasks and) Tj T* 0 Tw (can be called by automation when needed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 371.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Administration decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 338.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL .825623 Tw (Use shell scripts for local maintenance and Ansible for multi-server configuration. Keep scripts and playbooks in) Tj T* 0 Tw (version control, test changes on a staging server and review them before production.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 318.6019 m
+544.252 318.6019 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 303.6019 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 282.6019 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(VM RESOURCE ALLOCATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 236.6019 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.944556 Tw
+(The hypervisor shares physical CPU\054 memory\054 storage and network resources among guests\056 A VM with too) Tj
+T*
+0 Tw
+1.218797 Tw
+(many virtual CPUs may not perform better if the host is already busy\056 CPU ready time\054 storage latency and) Tj
+T*
+0 Tw
+(memory pressure should be considered during performance diagnosis) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 217.6019 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(GUEST OPERATIONS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 171.6019 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.163223 Tw
+(Every guest has its own operating system and therefore needs updates\054 users\054 monitoring\054 firewall settings and) Tj
+T*
+0 Tw
+0.743719 Tw
+(backups\056 Templates can reduce repetitive setup\054 but cloned VMs should receive unique identities\054 hostnames) Tj
+T*
+0 Tw
+(and credentials) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 152.6019 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(HOST FAILURE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 106.6019 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+2.46189 Tw
+(VM isolation does not protect against the physical host failing\056 Critical VMs should be distributed across) Tj
+T*
+0 Tw
+0.42189 Tw
+(separate hosts where possible\054 and the team should validate recovery using the actual hypervisor and storage) Tj
+T*
+0 Tw
+(architecture) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 87.60189 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+43 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+44 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+45 0 obj
+<<
+/Type /Page
+/Contents 46 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 47 0 R
+/F2 8 0 R
+/F2-0 48 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 7091
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 10) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK A3 \226 EVALUATE VIRTUALISATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (A3.1 Hypervisor types) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 711.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 2.903065 Tw (A hypervisor creates and manages virtual machines. Type-1 hypervisors run directly on hardware; Type-2) Tj T* 0 Tw (hypervisors run as applications hosted by an existing operating system.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 631.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 74 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Examples) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265.7874 60 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Characteristics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Type-1 / bare-metal) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (KVM \(Linux host kernel\), VMware ESXi,) Tj T* (Xen, Hyper-V) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265.7874 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Direct hardware control or integrated kernel) Tj T* (hypervisor; suited to server consolidation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Type-2 / hosted) Tj T* ET
+Q
+Q
+q
+1 0 0 1 101.378 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (VirtualBox, VMware Workstation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265.7874 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Runs on a host OS; convenient for desktop testing) Tj T* (and learning) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 74 m 453.5433 74 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 74 l S
+n 453.5433 0 m 453.5433 74 l S
+n 0 56 m 453.5433 56 l S
+n 0 28 m 453.5433 28 l S
+n 96.37795 0 m 96.37795 74 l S
+n 260.7874 0 m 260.7874 74 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 626.7008 cm
+Q
+q
+1 0 0 1 57.02362 605.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Full virtualisation and para-virtualisation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 559.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.846346 Tw (Full virtualisation presents virtual hardware so a guest operating system can run with limited modification.) Tj T* 0 Tw .873719 Tw (Hardware-assisted virtualisation uses CPU features such as Intel VT-x or AMD-V. Para-virtualisation uses guest) Tj T* 0 Tw (awareness or specialised interfaces to reduce overhead, for example virtio devices in KVM environments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 538.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (KVM overview) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 491.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .68439 Tw (KVM is part of the Linux kernel and uses hardware virtualisation extensions. QEMU provides machine emulation) Tj T* 0 Tw .511214 Tw (and device models, while virtio can provide efficient virtual network and storage devices. A VM has its own guest) Tj T* 0 Tw (kernel and operating system, so it provides a stronger OS boundary than a container.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 449.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 28.8 Tm /F4 7.2 Tf 9 TL (# Check hardware virtualisation support) Tj T* (lscpu | grep -E 'Virtualization|Architecture') Tj T* (ls -l /dev/kvm) Tj T* (# If supported, KVM tooling can be installed and used to create VMs.) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 403.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.358147 Tw (Evaluation: Type-1 virtualisation is a strong choice for a university server room. Type-2 is convenient for a) Tj T* 0 Tw 2.24999 Tw (student's development laptop, but it introduces host OS overhead and is less suitable for production server) Tj T* 0 Tw (consolidation.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 380.9017 m
+544.252 380.9017 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 365.9017 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 344.9017 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(VIRTUALISATION USE CASES) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 298.9017 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.488941 Tw
+(Virtual machines are useful for test environments\054 legacy software\054 separate operating\055system requirements) Tj
+T*
+0 Tw
+0.151772 Tw
+(and server consolidation\056 A student can create a Linux guest to test deployment commands without altering the) Tj
+T*
+0 Tw
+(host system) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 279.9017 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SNAPSHOTS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 233.9017 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.644609 Tw
+(Snapshots can be useful before a short maintenance change\054 but they are not a backup\056 A snapshot may) Tj
+T*
+0 Tw
+0.241079 Tw
+(depend on the original virtual disk and can grow over time\056 For important data\054 use independent backup copies) Tj
+T*
+0 Tw
+(and test restoration) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 214.9017 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(NETWORK AND STORAGE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 182.9017 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 18 Tm
+/F1-0 10 Tf
+14 TL
+0.09631 Tw
+(VMs require virtual networking and virtual disks\056 Performance depends on the host hardware\054 storage backend\054) Tj
+T*
+0 Tw
+(driver support and resource contention\056 Use suitable virtual drivers and monitor the host as well as the guest) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 163.9017 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 117.9017 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.020522 Tw
+(A VM\055based design can isolate the proxy\054 application and database roles\056 However\054 placing all three on one) Tj
+T*
+0 Tw
+1.40213 Tw
+(physical host still creates a shared failure point\056 If high availability is required\054 use more than one host and) Tj
+T*
+0 Tw
+(confirm that storage\054 networking and recovery procedures support the intended availability objective\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 98.90173 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 66.90173 cm
+q
+BT
+1 0 0 1 0 18 Tm
+0.808016 Tw
+14 TL
+/F1-0 10 Tf
+0 0 0 rg
+<7f2055736520736e617073686f7473206f6e6c792061732073686f72742d7465726d20726f6c6c6261636b206169642020207f204261636b207570206461746120696e646570656e64656e746c792020207f20436865636b207669727475616c206e6574776f726b20616e64> Tj
+T*
+0 Tw
+(storage performance) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+47 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+48 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+49 0 obj
+<<
+/Type /Page
+/Contents 50 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 51 0 R
+/F2 8 0 R
+/F2-0 52 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+50 0 obj
+<<
+/Length 6971
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A3.2 BENEFITS, COSTS AND VM DESIGN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Benefits) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 698.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.325441 Tw (Virtual machines isolate workloads, permit server consolidation, provide snapshots for selected maintenance) Tj T* 0 Tw .085256 Tw (workflows and enable live migration where the platform and storage/network design support it. They allow different) Tj T* 0 Tw (operating systems to run on the same physical host and help create repeatable environments.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 677.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Costs and limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 630.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL -0.08891 Tw (Each VM requires guest OS memory, disk space, patching and monitoring. Virtualisation adds some CPU, memory) Tj T* 0 Tw 5.009142 Tw (and I/O overhead. Snapshots are not a substitute for backups, especially for database consistency.) Tj T* 0 Tw (Overcommitting resources can cause contention and unpredictable latency.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 516.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 108 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Resource) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (VM planning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (CPU) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Allocate vCPUs based on observed workload; avoid oversubscription during peak unless validated) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (RAM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Reserve host memory; account for each guest plus hypervisor overhead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Disk) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Use fast storage for database; monitor latency and capacity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Network) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Separate management, application and storage traffic where practical) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Back up VM data and test restore; document recovery objectives) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 108 m 453.5433 108 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 108 l S
+n 453.5433 0 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 85.03937 0 m 85.03937 108 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 511.7008 cm
+Q
+q
+1 0 0 1 57.02362 490.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Suggested portal VM arrangement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 430.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL .317308 Tw (A small deployment could use one VM for the reverse proxy, two VMs for application replicas and a database VM) Tj T* 0 Tw .048523 Tw (with protected storage. For stronger availability, place replicas on different physical hosts and ensure the database) Tj T* 0 Tw .275297 Tw (backup and recovery plan is tested. A single-host VM arrangement does not remove the physical host as a failure) Tj T* 0 Tw (point.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 397.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 3.334168 Tw (Evaluation: virtualisation improves consolidation and flexibility, but high availability requires multiple hosts,) Tj T* 0 Tw (redundant networking/storage and operational procedures\227not merely creating more VMs.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 375.8504 m
+544.252 375.8504 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 360.8504 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 339.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CONTAINER BUILD) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 293.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.21295 Tw
+(A container image should include the application and required runtime dependencies but avoid unnecessary) Tj
+T*
+0 Tw
+0.014556 Tw
+(packages\056 Smaller images reduce transfer time and may reduce the number of components that need patching\056) Tj
+T*
+0 Tw
+(Use trusted base images and rebuild when security updates are released) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 274.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(RUNTIME SECURITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 228.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.20189 Tw
+(Run as a non\055root user\054 avoid privileged mode\054 limit capabilities and mount only required data\056 Environment) Tj
+T*
+0 Tw
+3.389882 Tw
+(variables can be convenient for local demonstrations\054 but production secrets should be provided by a) Tj
+T*
+0 Tw
+(secret\055management mechanism) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 209.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(PERSISTENCE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 163.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.658334 Tw
+(Container filesystems are generally disposable\056 Database files and user\055uploaded content should be stored in) Tj
+T*
+0 Tw
+2.429029 Tw
+(persistent volumes or managed storage\056 A container replacement must not accidentally remove essential) Tj
+T*
+0 Tw
+(records) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 144.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 98.85039 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.430522 Tw
+(The portal container should be treated as replaceable\056 Deployment should start a new container from a known) Tj
+T*
+0 Tw
+0.178138 Tw
+(image\054 verify health and then direct traffic to it\056 Persistent records must live outside the writable container layer\056) Tj
+T*
+0 Tw
+(This separation allows application releases to be updated without losing the database contents\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 79.85039 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+51 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+52 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+53 0 obj
+<<
+/Type /Page
+/Contents 54 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 55 0 R
+/F2 8 0 R
+/F2-0 56 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+54 0 obj
+<<
+/Length 6555
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 12) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK A4 \226 EVALUATE CONTAINERISATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (A4.1 How containers work) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 684.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 2.467025 Tw (Linux containers share the host kernel but isolate processes and resources. Namespaces provide views of) Tj T* 0 Tw .355989 Tw (resources such as process IDs, network interfaces, mounts and hostnames. Control groups \(cgroups\) account for) Tj T* 0 Tw 2.279739 Tw (and limit resource consumption such as CPU and memory. Container images package application files and) Tj T* 0 Tw (dependencies into layered, immutable image layers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 606.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 64.8 Tm /F4 7.2 Tf 9 TL (Image layers \(conceptual\)) Tj T* (Layer 4: application source and configuration) Tj T* (Layer 3: Python dependencies) Tj T* (Layer 2: Python runtime / base image) Tj T* (Layer 1: minimal base filesystem) Tj T*  T* (Container runtime creates:) Tj T* (namespaces + cgroups + filesystem view + process) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 585.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Image build and run lifecycle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 539.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.776256 Tw (A Dockerfile describes build steps. The builder creates reusable image layers. At runtime, Docker or another) Tj T* 0 Tw .804897 Tw (container runtime creates a container from the image, attaches a network, mounts volumes if needed and starts) Tj T* 0 Tw (the configured process. Containers are lightweight because they do not boot a separate kernel.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 518.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Namespaces and cgroups) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 387.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 126 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Mechanism) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Function) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PID namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Container sees its own process tree) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Network namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Isolated network interfaces, routes and ports) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Mount namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Isolated mount view) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (UTS namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Hostname isolation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (User namespace) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (User ID mapping and privilege isolation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (cgroups) Tj T* ET
+Q
+Q
+q
+1 0 0 1 124.0551 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Resource accounting and limits) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 126 m 453.5433 126 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 126 l S
+n 453.5433 0 m 453.5433 126 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 119.0551 0 m 119.0551 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 382.2008 cm
+Q
+q
+1 0 0 1 57.02362 349.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL .118823 Tw (Evaluation: containers make deployments consistent and fast, but they share the host kernel. Host security, image) Tj T* 0 Tw (provenance, user privileges and network boundaries must be managed carefully.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 321.9694 m
+544.252 321.9694 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 306.9694 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 285.9694 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(VM AND CONTAINER TRADE\055OFF) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 239.9694 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.979223 Tw
+(Containers are efficient for application replicas because they share a host kernel\056 Virtual machines provide a) Tj
+T*
+0 Tw
+0.256772 Tw
+(separate guest kernel and can be better suited to different operating systems or workloads requiring a stronger) Tj
+T*
+0 Tw
+(isolation boundary\056 The choice depends on security requirements and operational skills) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 220.9694 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(PORTABILITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 174.9694 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.804168 Tw
+(An image can be used across compatible environments\054 but portability is not automatic\056 CPU architecture\054) Tj
+T*
+0 Tw
+1.557565 Tw
+(kernel features\054 external services\054 secrets\054 mounted paths and network rules can differ\056 Deployment testing) Tj
+T*
+0 Tw
+(should confirm the target environment matches the image assumptions) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 155.9694 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(ROLLBACK) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 109.9694 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+-0.048981 Tw
+(Keep a previous known\055good image tag\056 If a new version fails health checks or causes elevated errors\054 revert to) Tj
+T*
+0 Tw
+7.059029 Tw
+(the previous version while investigating\056 A database schema change may require a separate) Tj
+T*
+0 Tw
+(backward\055compatible migration plan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 90.96945 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+55 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+56 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+57 0 obj
+<<
+/Type /Page
+/Contents 58 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 59 0 R
+/F2 8 0 R
+/F2-0 60 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+58 0 obj
+<<
+/Length 7940
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 13) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A4.2 CONTAINERS VERSUS VIRTUAL MACHINES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 623.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 136 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 122 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Dimension) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 122 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Container) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 122 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Virtual machine) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Start-up) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Often seconds or less; depends on app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Usually slower; guest OS boot) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Memory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Shares host kernel; usually lower overhead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Guest OS consumes memory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Isolation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Process/resource isolation; shared kernel) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Separate guest kernel; stronger OS boundary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Image / disk) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Layered image; writable container layer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Virtual disk containing OS and data) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Portability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Consistent image across compatible hosts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 32 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Portable VM image, but often larger) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Best fit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 90.03937 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Microservices, web apps, CI/CD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 274.2913 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Legacy apps, different OS/kernel, stronger) Tj T* (boundary) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 136 m 453.5433 136 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 136 l S
+n 453.5433 0 m 453.5433 136 l S
+n 0 118 m 453.5433 118 l S
+n 0 100 m 453.5433 100 l S
+n 0 82 m 453.5433 82 l S
+n 0 64 m 453.5433 64 l S
+n 0 46 m 453.5433 46 l S
+n 0 28 m 453.5433 28 l S
+n 85.03937 0 m 85.03937 136 l S
+n 269.2913 0 m 269.2913 136 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 618.7008 cm
+Q
+q
+1 0 0 1 57.02362 597.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Recommended portal use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 551.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL .82309 Tw (Use containers for the stateless web application and worker services. Keep database state in persistent storage) Tj T* 0 Tw 2.194256 Tw (and apply a reliable backup process. A database can also be containerised for development and controlled) Tj T* 0 Tw (deployments, but production storage, recovery, upgrades and security need careful planning.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 530.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Alternative: run portal and database in separate VMs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 470.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 2.37255 Tw (A VM per service gives each service a separate guest OS and can provide a stronger isolation boundary.) Tj T* 0 Tw .075226 Tw (However, VM start-up may take minutes rather than seconds, memory use is higher, OS patching is repeated, and) Tj T* 0 Tw .322785 Tw (the host must allocate capacity for every guest. Containers provide better density for a stateless portal fleet, while) Tj T* 0 Tw (VMs remain useful for legacy services or workloads requiring separate kernels.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 423.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.150459 Tw (Evaluation: the portal's application tier is a good container candidate because it can be replicated and updated) Tj T* 0 Tw 2.56035 Tw (independently. Stateful database design should prioritise durable storage, backups, consistency and restore) Tj T* 0 Tw (testing.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 404.4746 m
+544.252 404.4746 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 389.4746 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 368.4746 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CLOUD RESPONSIBILITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 322.4746 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.732025 Tw
+(Cloud services reduce the amount of physical infrastructure the university must maintain\054 but the organisation) Tj
+T*
+0 Tw
+4.518031 Tw
+(remains responsible for identity\054 access\054 data protection\054 configuration\054 cost and application security\056) Tj
+T*
+0 Tw
+(Responsibility differs by service model) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 303.4746 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(HYBRID CONNECTIVITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 257.4746 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.095596 Tw
+(The on\055premises and cloud environments need secure connectivity\054 DNS\054 routing and monitoring\056 If a database) Tj
+T*
+0 Tw
+2.12131 Tw
+(is accessed across the link\054 latency and connection reliability must be considered\056 Sensitive data transfer) Tj
+T*
+0 Tw
+(should be encrypted) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 238.4746 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(COST CONTROL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 192.4746 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.84131 Tw
+(Burst capacity should be provisioned only when needed and removed or scaled down afterward\056 Budgets\054) Tj
+T*
+0 Tw
+0.395522 Tw
+(usage alerts and tagging help identify which resources are consuming money\056 Test the scaling plan before the) Tj
+T*
+0 Tw
+(result event) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 173.4746 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 113.4746 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+1.71989 Tw
+(Hybrid cloud capacity should be planned in advance\054 not improvised on result day\056 Confirm quotas\054 image) Tj
+T*
+0 Tw
+-0.021547 Tw
+(availability\054 network connectivity\054 identity permissions and the process for scaling back\056 If the cloud environment) Tj
+T*
+0 Tw
+0.895785 Tw
+(is used for temporary replicas\054 ensure they can access the required data securely and do not expose private) Tj
+T*
+0 Tw
+(database services\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 94.47465 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 62.47465 cm
+q
+BT
+1 0 0 1 0 18 Tm
+0.669016 Tw
+14 TL
+/F1-0 10 Tf
+0 0 0 rg
+<7f2053656375726520687962726964206c696e6b7320616e642064617461207472616e73666572732020207f2053657420636c6f75642062756467657420616e6420757361676520616c657274732020207f205363616c6520646f776e206275727374207265736f7572636573> Tj
+T*
+0 Tw
+(after event) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+59 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+60 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+61 0 obj
+<<
+/Type /Page
+/Contents 62 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 63 0 R
+/F2 8 0 R
+/F2-0 64 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+62 0 obj
+<<
+/Length 6981
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 14) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK A5 \226 CLOUD DEPLOYMENT AND ORCHESTRATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (A5.1 IaaS, PaaS and SaaS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 617.7008 cm
+q
+.866667 .905882 .941176 rg
+n 0 122 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 81.53543 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (What provider manages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (University manages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 379.1732 108 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Portal use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (IaaS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 81.53543 90 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Physical infrastructure and virtualisation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 80 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (VM OS, middleware, app, database,) Tj T* (networking configuration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 379.1732 80 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Flexible VMs for) Tj T* (app and database) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (PaaS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 81.53543 62 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Infrastructure, OS/runtime platform) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 52 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Application code, data and) Tj T* (configuration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 379.1732 42 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F1 8 Tf 10 TL (Managed app) Tj T* (platform reduces) Tj T* (patching) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (SaaS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 81.53543 24 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Complete hosted application) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 14 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Users, data/configuration and access) Tj T* (policies) Tj T* ET
+Q
+Q
+q
+1 0 0 1 379.1732 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 22 Tm /F1 8 Tf 10 TL (Could be used for) Tj T* (unrelated university) Tj T* (systems) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 122 m 453.5433 122 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 122 l S
+n 453.5433 0 m 453.5433 122 l S
+n 0 104 m 453.5433 104 l S
+n 0 76 m 453.5433 76 l S
+n 0 38 m 453.5433 38 l S
+n 76.53543 0 m 76.53543 122 l S
+n 232.4409 0 m 232.4409 122 l S
+n 374.1732 0 m 374.1732 122 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 612.7008 cm
+Q
+q
+1 0 0 1 57.02362 566.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.564303 Tw (For the result portal, IaaS gives control over OS and deployment but requires more administration. PaaS can) Tj T* 0 Tw .767882 Tw (reduce operations and speed deployment, provided the runtime and database services fit requirements. SaaS is) Tj T* 0 Tw (not normally the model for hosting a custom portal unless a suitable packaged service exists.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 545.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Suggested hybrid design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 432.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 100.8 Tm /F4 7.2 Tf 9 TL (On-premises:) Tj T* (  private VM cluster / container platform) Tj T* (  monitoring + backups + admin VPN) Tj T*  T* (Cloud:) Tj T* (  public DNS + load balancer) Tj T* (  burst application replicas for result-day load) Tj T* (  managed database option / backup storage) Tj T*  T* (Traffic:) Tj T* (  DNS -> load balancer -> app replicas) Tj T* (                     -> private DB / replicated data) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 399.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL .725334 Tw (The hybrid approach uses the university's existing server room for baseline demand and cloud resources for the) Tj T* 0 Tw (exceptional result-day peak. It must be tested for connectivity, latency, data synchronisation, security and failover.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 375.8504 m
+544.252 375.8504 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 360.8504 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 339.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(KUBERNETES CONTROLLERS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 293.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.387223 Tw
+(A Deployment declares the number of replicas and the desired image\056 The controller compares the desired) Tj
+T*
+0 Tw
+-0.057444 Tw
+(state with the current state and makes adjustments\056 This reconciliation model helps maintain service even when) Tj
+T*
+0 Tw
+(individual pods fail) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 274.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(HEALTH CHECKS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 228.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.14402 Tw
+(Readiness checks decide whether a pod can receive traffic\056 Liveness checks detect a process that is stuck and) Tj
+T*
+0 Tw
+0.537397 Tw
+(may restart it\056 Startup checks can allow slow initialisation\056 Poorly designed checks can cause restart loops\054 so) Tj
+T*
+0 Tw
+(probe endpoints should be lightweight and reliable) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 209.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(LIMITS AND REQUESTS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 163.8504 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+5.074395 Tw
+(Requests influence scheduling by describing expected resource needs\056 Limits cap certain resource) Tj
+T*
+0 Tw
+0.070696 Tw
+(consumption\056 Incorrectly low limits can cause throttling or out\055of\055memory termination\073 excessively high requests) Tj
+T*
+0 Tw
+(can prevent the scheduler from placing workloads) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 144.8504 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 98.85039 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.508797 Tw
+(A scaling policy should include a minimum replica count to keep the service ready\054 a maximum to protect cost) Tj
+T*
+0 Tw
+0.197686 Tw
+(and a metric that reflects demand\056 Scaling takes time\054 so test the policy before the event\056 For predictable result) Tj
+T*
+0 Tw
+(publication\054 pre\055scaling may be more reliable than waiting for a metric to rise after users arrive\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 79.85039 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+63 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+64 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+65 0 obj
+<<
+/Type /Page
+/Contents 66 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 67 0 R
+/F2 8 0 R
+/F2-0 68 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+66 0 obj
+<<
+/Length 6063
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 15) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (A5.2 KUBERNETES ORCHESTRATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 705.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 1.821321 Tw (Kubernetes manages containerised applications. A Deployment maintains the desired number of replicas and) Tj T* 0 Tw 1.457056 Tw (replaces failed pods. A Service provides stable discovery and load balancing within the cluster. Requests and) Tj T* 0 Tw 1.39768 Tw (limits guide resource scheduling and constrain containers. Horizontal Pod Autoscaling can adjust replica count) Tj T* 0 Tw (based on metrics when metrics collection and scaling configuration are available.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 636.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 55.8 Tm /F4 7.2 Tf 9 TL (Kubernetes building blocks) Tj T* (Deployment -> desired replicas / rollout) Tj T* (Pods -> application containers) Tj T* (Service -> stable endpoint / load balancing) Tj T* (Readiness probe -> receives traffic only when ready) Tj T* (Liveness probe -> restart unhealthy container) Tj T* (HPA -> adjusts replica count from metrics) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 615.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (How it supports result-day scaling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 569.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.845923 Tw (Before results are published, the team can increase the minimum replica count and confirm cluster capacity.) Tj T* 0 Tw .631814 Tw (During the event, autoscaling can add pods if CPU or another configured metric exceeds a target. The database) Tj T* 0 Tw (may still be the bottleneck, so scaling application replicas alone does not guarantee throughput.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 548.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Recovery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 501.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL -0.129192 Tw (If a pod exits, the Deployment controller creates a replacement. If a node fails, pods may be rescheduled to healthy) Tj T* 0 Tw .54189 Tw (nodes if capacity and storage constraints permit. A readiness probe prevents an unready instance from receiving) Tj T* 0 Tw (traffic. A liveness probe can restart a stuck process.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 480.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Alternative: fixed-size VMs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 434.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.068547 Tw (Fixed VMs sized for the result-day peak may respond predictably, but remain idle most of the year and require) Tj T* 0 Tw 2.795923 Tw (manual scaling. Kubernetes can use resources more efficiently if it is correctly operated, but adds cluster) Tj T* 0 Tw (complexity, networking, monitoring, upgrades and skills requirements.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 401.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL 1.564303 Tw (Evaluation: Kubernetes is justified only if the team can operate it. A simpler managed container platform may) Tj T* 0 Tw (deliver similar scaling with lower maintenance burden.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 377.5342 m
+544.252 377.5342 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 362.5342 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 341.5342 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REALISTIC TESTING) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 295.5342 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.896027 Tw
+(A benchmark should use representative request paths\054 data sizes and authentication behaviour\056 Test both) Tj
+T*
+0 Tw
+0.831411 Tw
+(steady traffic and sudden bursts\056 Record response latency percentiles\054 throughput\054 error rates\054 CPU\054 memory) Tj
+T*
+0 Tw
+(and database activity) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 276.5342 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(BOTTLENECKS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 230.5342 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.469873 Tw
+(Application replicas may not solve a database bottleneck\056 Connection pools\054 query plans\054 indexes\054 caching\054) Tj
+T*
+0 Tw
+0.93989 Tw
+(network bandwidth and storage latency can limit the entire service\056 Load testing should include the database) Tj
+T*
+0 Tw
+(and any external dependency) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 211.5342 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(FAILURE TEST) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 165.5342 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.89402 Tw
+(Test what happens if one application instance stops\054 a node becomes unavailable\054 the database is slow or a) Tj
+T*
+0 Tw
+0.572025 Tw
+(deployment is rolled back\056 Recovery should be observed and documented\054 not assumed from the architecture) Tj
+T*
+0 Tw
+(diagram) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 146.5342 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 86.53417 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 46 Tm
+/F1-0 10 Tf
+14 TL
+1.320491 Tw
+(The load test should be performed in a controlled environment and should not target a live university portal) Tj
+T*
+0 Tw
+0.79589 Tw
+(without permission\056 Increase request volume gradually\054 monitor the service and stop if errors or resource use) Tj
+T*
+0 Tw
+2.862397 Tw
+(become unsafe\056 Report test assumptions and limits so the results are not mistaken for a guarantee of) Tj
+T*
+0 Tw
+(production capacity\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 67.53417 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+67 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+68 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+69 0 obj
+<<
+/Type /Page
+/Contents 70 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 71 0 R
+/F2 8 0 R
+/F2-0 72 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+70 0 obj
+<<
+/Length 6290
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 16) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (PART B \226 IMPLEMENTATION | TASK B1: ADMINISTER LINUX) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 719.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.327825 Tw (Part B asks the student to use a Linux machine or VM, run commands, capture outputs and compare the) Tj T* 0 Tw .928856 Tw (implementation with Part A. This page provides a reproducible command checklist. Outputs depend on the host) Tj T* 0 Tw (and must be recorded from the actual system.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 698.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (B1.1 Observe system) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 567.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 118.8 Tm /F4 7.2 Tf 9 TL (# Identify OS and kernel) Tj T* (cat /etc/os-release) Tj T* (uname -a) Tj T*  T* (# CPU, memory, disk, network) Tj T* (lscpu) Tj T* (free -h) Tj T* (df -h) Tj T* (ss -tulpen) Tj T*  T* (# Processes and system load) Tj T* (ps aux --sort=-%cpu | head) Tj T* (top) Tj T* (vmstat 1 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 546.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (What each value means) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 415.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 126 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Command) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Interpretation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (ps / top) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 94 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Processes, CPU and memory use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (free -h) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 76 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Total, used, available and swap memory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (df -h) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Filesystem capacity and percentage used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (ss -tulpen) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Listening sockets and ports) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (vmstat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Runnable tasks, memory, swap, I/O and CPU) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (uptime) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Load averages and uptime) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 126 m 453.5433 126 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 126 l S
+n 453.5433 0 m 453.5433 126 l S
+n 0 108 m 453.5433 108 l S
+n 0 90 m 453.5433 90 l S
+n 0 72 m 453.5433 72 l S
+n 0 54 m 453.5433 54 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 113.3858 0 m 113.3858 126 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 410.2008 cm
+Q
+q
+1 0 0 1 57.02362 363.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.303823 Tw (Record hostname, OS release, kernel version, CPU model and core count, total RAM, available RAM, root) Tj T* 0 Tw .858556 Tw (filesystem capacity and network listening ports. Add screenshots of the command outputs to the GitHub Task01) Tj T* 0 Tw (folder.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 343.8586 m
+544.252 343.8586 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 328.8586 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 307.8586 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(RECORDING RESULTS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 261.8586 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.015223 Tw
+(Capture screenshots with the command visible and enough terminal context to identify the machine\056 Record the) Tj
+T*
+0 Tw
+2.091223 Tw
+(date\054 operating\055system version and command used\056 If a command fails because a package is missing or) Tj
+T*
+0 Tw
+(permission is denied\054 document the error and the corrective action) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 242.8586 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SAFETY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 196.8586 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.812025 Tw
+(Do not run unfamiliar commands as root without understanding their effect\056 Avoid destructive disk commands) Tj
+T*
+0 Tw
+0.12389 Tw
+(and do not use production data in a test environment\056 Protect screenshots that contain usernames\054 hostnames\054) Tj
+T*
+0 Tw
+(IP addresses or secrets) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 177.8586 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REPRODUCIBILITY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 145.8586 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 18 Tm
+/F1-0 10 Tf
+14 TL
+0.994609 Tw
+(A result is reproducible when another student can follow the same steps in a similar environment and obtain) Tj
+T*
+0 Tw
+(comparable output\056 Include prerequisites\054 command sequence and expected checks in the README) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 126.8586 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 80.85858 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+-0.126353 Tw
+(The practical report should contain a brief explanation after each screenshot\056 A screenshot alone does not show) Tj
+T*
+0 Tw
+0.814353 Tw
+(what was learned\056 Mention the command\054 the important field or value\054 and how it relates to the design\056 Keep) Tj
+T*
+0 Tw
+(terminal output readable and crop only irrelevant desktop areas\054 not the command or result\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 61.85858 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+71 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+72 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+73 0 obj
+<<
+/Type /Page
+/Contents 74 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 75 0 R
+/F2 8 0 R
+/F2-0 76 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+74 0 obj
+<<
+/Length 5241
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 17) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (B1.2 SHELL SCRIPT: LOG ANALYSIS AND DISK ALERT) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Complete code \226 web access log summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 568.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 163.8 Tm /F4 7.2 Tf 9 TL (#!/usr/bin/env bash) Tj T* (set -euo pipefail) Tj T*  T* (log_file="${1:-access.log}") Tj T* (if [[ ! -f "$log_file" ]]; then) Tj T* (  echo "Usage: $0 <access-log-file>" >&2) Tj T* (  exit 1) Tj T* (fi) Tj T*  T* (echo "Requests per status code:") Tj T* (awk '{print $9}' "$log_file" | sort | uniq -c | sort -k2,2) Tj T*  T* (echo) Tj T* (echo "Busiest client:") Tj T* (awk '{print $1}' "$log_file" | sort | uniq -c | sort -nr | head -1) Tj T*  T* (echo) Tj T* (echo "Total bytes sent:") Tj T* (awk '{sum += $10} END {print sum}' "$log_file") Tj T* ET
+Q
+q
+1 0 0 1 57.02362 522.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 2.975759 Tw (Save as log-summary.sh and execute: chmod +x log-summary.sh; ./log-summary.sh access.log. The script) Tj T* 0 Tw .011692 Tw (extracts status code from field 9, client IP from field 1 and bytes from field 10 for a common combined-style access) Tj T* 0 Tw (log. Log formats differ; confirm field positions before use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 501.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Disk-space alert script) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 415.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 73.8 Tm /F4 7.2 Tf 9 TL (#!/usr/bin/env bash) Tj T* (set -euo pipefail) Tj T* (threshold="${1:-80}") Tj T* (usage=$\(df -P / | awk 'NR==2 {gsub\("%","",$5\); print $5}'\)) Tj T* (if \(\( usage >= threshold \)\); then) Tj T* (  echo "ALERT: root filesystem usage is ${usage}% \(threshold ${threshold}%\)") Tj T* (else) Tj T* (  echo "OK: root filesystem usage is ${usage}%") Tj T* (fi) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 368.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.720962 Tw (The disk script reads the root filesystem percentage and prints a warning when it reaches the threshold. For) Tj T* 0 Tw 2.322522 Tw (production, send alerts to a monitoring system, test failure cases and ensure the script has an appropriate) Tj T* 0 Tw (execution environment.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 350.5937 m
+544.252 350.5937 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 335.5937 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 314.5937 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SCRIPT VALIDATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 268.5937 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.733432 Tw
+(Test the log script with a small sample file containing several status codes\054 client addresses and byte counts\056) Tj
+T*
+0 Tw
+0.832256 Tw
+(Confirm the field positions match the chosen log format\056 Empty files and missing files should produce a clear) Tj
+T*
+0 Tw
+(result rather than an unexplained error) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 249.5937 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(DISK ALERT LIMITATION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 203.5937 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.049897 Tw
+(The sample alert checks only the root filesystem and prints a message\056 A production monitoring solution should) Tj
+T*
+0 Tw
+1.608556 Tw
+(check all important mount points\054 alert through email or a monitoring platform\054 and avoid sending repeated) Tj
+T*
+0 Tw
+(alerts for the same condition) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 184.5937 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SHELL BEST PRACTICE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 138.5937 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.084272 Tw
+(Using set \055euo pipefail helps catch some errors\054 but scripts should still validate arguments and handle expected) Tj
+T*
+0 Tw
+1.82989 Tw
+(failure cases\056 Quote variable expansions to prevent unintended word splitting and use clear exit codes for) Tj
+T*
+0 Tw
+(automation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 119.5937 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 73.5937 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.648797 Tw
+(For log analysis\054 use a test log with known entries and manually verify the counts\056 Compare the script\047s totals) Tj
+T*
+0 Tw
+1.71402 Tw
+(with a simple expected result\056 This is a basic correctness test\056 Include the script\054 sample input and output) Tj
+T*
+0 Tw
+(together in the repository so the examiner can reproduce the demonstration\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 54.5937 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+75 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+76 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+77 0 obj
+<<
+/Type /Page
+/Contents 78 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 79 0 R
+/F2 8 0 R
+/F2-0 80 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+78 0 obj
+<<
+/Length 5722
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 18) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (B1.3 SERVICES, NETWORK AND CRON) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Example cron schedule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 667.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 64.8 Tm /F4 7.2 Tf 9 TL (# Edit the current user's crontab) Tj T* (crontab -e) Tj T*  T* (# Run log summary every hour at minute 0) Tj T* (0 * * * * /opt/portal/scripts/log-summary.sh /var/log/nginx/access.log >> /var/log/portal-summary.log 2>&1) Tj T*  T* (# Check root disk every 15 minutes) Tj T* (*/15 * * * * /opt/portal/scripts/disk-alert.sh 80 >> /var/log/disk-alert.log 2>&1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 621.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.45769 Tw (Cron uses a limited environment. Use absolute paths, redirect output, ensure permissions and check the cron) Tj T* 0 Tw .424296 Tw (service. The sample scripts should be tested manually before scheduling. For system-wide schedules, /etc/cron.d) Tj T* 0 Tw (entries include a user field.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 600.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Run a sample portal behind Nginx) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 532.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 55.8 Tm /F4 7.2 Tf 9 TL (# Install packages \(Debian/Ubuntu example\)) Tj T* (sudo apt update) Tj T* (sudo apt install nginx python3 python3-venv) Tj T*  T* (# Verify Nginx) Tj T* (systemctl status nginx) Tj T* (curl -I http://localhost) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 485.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.47863 Tw (In the completed practical, run the sample portal as a systemd service or container and configure Nginx as a) Tj T* 0 Tw .497491 Tw (reverse proxy. Do not expose the app's development server directly to the internet. Use TLS for public traffic and) Tj T* 0 Tw (limit SSH to a trusted network.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Comparison with Part A) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 404.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 2.239703 Tw (Part A proposed dedicated service accounts, reverse proxy, firewall, logging and automation. Part B should) Tj T* 0 Tw 3.053946 Tw (demonstrate those ideas through system commands, service status, log inspection, scheduled scripts and) Tj T* 0 Tw 1.278042 Tw (configuration. If a local machine does not have Nginx or a server VM, record that as a limitation and install or) Tj T* 0 Tw (provision it before claiming deployment.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 379.218 m
+544.252 379.218 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 364.218 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 343.218 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CRON TROUBLESHOOTING) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 311.218 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 18 Tm
+/F1-0 10 Tf
+14 TL
+1.909903 Tw
+(If a scheduled job does not run\054 inspect the cron service\054 user crontab\054 system logs\054 file permissions and) Tj
+T*
+0 Tw
+(environment\056 Cron may not use the same PATH as an interactive shell\054 so use absolute command paths) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 292.218 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(NETWORK CHECKS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 260.218 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 18 Tm
+/F1-0 10 Tf
+14 TL
+1.178417 Tw
+(Check that the service is listening on the intended address and port\056 Use curl for an HTTP check and ss to) Tj
+T*
+0 Tw
+(inspect sockets\056 Confirm firewall rules permit the expected traffic but block unnecessary access) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 241.218 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(SERVICE RECOVERY) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 195.218 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+1.055223 Tw
+(A restart may restore a service temporarily\054 but repeated restarts should trigger investigation\056 Check logs for) Tj
+T*
+0 Tw
+3.469835 Tw
+(configuration errors\054 resource exhaustion\054 failed dependencies and permission problems\056 Document the) Tj
+T*
+0 Tw
+(recovery steps in a runbook) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 176.218 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 130.218 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.252739 Tw
+(For scheduled maintenance\054 record the schedule\054 script path\054 owner\054 expected duration and log location\056 Avoid) Tj
+T*
+0 Tw
+0.890439 Tw
+(overlapping jobs if the script may take longer than its interval\056 A lock file or other concurrency control can be) Tj
+T*
+0 Tw
+(used for tasks that should not run twice at once\056 Review failures regularly\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 111.218 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(REVIEW CHECKLIST) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 93.21795 cm
+q
+BT
+1 0 0 1 0 4 Tm
+14 TL
+/F1-0 10 Tf
+0 0 0 rg
+<7f20496e73706563742073657276696365206c6f6773206166746572206661696c7572652020207f2056616c696461746520706f72747320616e64206669726577616c6c2072756c65732020207f20446f63756d656e74207265636f7665727920737465707320696e20612072756e626f6f6b> Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+79 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+80 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+81 0 obj
+<<
+/Type /Page
+/Contents 82 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 83 0 R
+/F2 8 0 R
+/F2-0 84 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+82 0 obj
+<<
+/Length 4749
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 19) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (TASK B2 \226 CONTAINERISE THE PORTAL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Dockerfile solution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 649.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 82.8 Tm /F4 7.2 Tf 9 TL (# Dockerfile) Tj T* (FROM python:3.12-slim) Tj T* (WORKDIR /app) Tj T* (COPY requirements.txt .) Tj T* (RUN pip install --no-cache-dir -r requirements.txt) Tj T* (COPY app.py .) Tj T* (RUN useradd --system --uid 10001 portal) Tj T* (USER portal) Tj T* (EXPOSE 8000) Tj T* (CMD ["gunicorn", "--bind", "0.0.0.0:8000", "app:app"]) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 628.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (requirements.txt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 605.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 10.8 Tm /F4 7.2 Tf 9 TL (flask) Tj T* (gunicorn) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 584.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Minimal app.py) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 489.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 82.8 Tm /F4 7.2 Tf 9 TL (from flask import Flask) Tj T* (app = Flask\(__name__\)) Tj T*  T* (@app.get\("/"\)) Tj T* (def home\(\):) Tj T* (    return "University Result Portal - sample") Tj T*  T* (@app.get\("/health"\)) Tj T* (def health\(\):) Tj T* (    return {"status": "healthy"}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 468.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Build and run) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 82.8 Tm /F4 7.2 Tf 9 TL (docker build -t result-portal:1.0 .) Tj T* (docker run -d --name result-portal -p 8000:8000 \\) Tj T* (  --cpus="1.0" --memory="512m" result-portal:1.0) Tj T*  T* (docker ps) Tj T* (docker stats --no-stream) Tj T* (docker images) Tj T* (docker history result-portal:1.0) Tj T* (curl http://localhost:8000) Tj T* (curl http://localhost:8000/health) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 327.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL -0.062011 Tw (Expected validation: the image builds successfully, the container is Running, the portal responds on localhost:8000) Tj T* 0 Tw .276403 Tw (and the health endpoint returns a healthy status. These are expected checks, not recorded results from the user's) Tj T* 0 Tw (device.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.082353 0.223529 0.356863 RG
+0.8 w
+n
+51.02362 308.4992 m
+544.252 308.4992 l
+S
+BT
+/F2-0 10.5 Tf
+12.6 TL
+ET
+0.082353 0.223529 0.356863 rg
+BT
+1 0 0 1 51.02362 293.4992 Tm
+(ADDITIONAL EXPLANATION AND PRACTICAL NOTES) Tj
+T*
+ET
+q
+1 0 0 1 51.02362 272.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(IMAGE HYGIENE) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 226.4992 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.49989 Tw
+(Use a maintained base image and rebuild periodically to receive security fixes\056 Pin versions for reproducibility\054) Tj
+T*
+0 Tw
+0.423223 Tw
+(scan images where tools are available\054 and avoid embedding credentials in image layers\056 Build context should) Tj
+T*
+0 Tw
+(exclude unnecessary files such as local secrets and cache folders) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 207.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(CONTAINER DIAGNOSTICS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 161.4992 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.187397 Tw
+(Use docker logs to inspect application output\054 docker inspect to examine configuration and docker stats to view) Tj
+T*
+0 Tw
+0.161223 Tw
+(resource use\056 If the application cannot be reached\054 check container status\054 port mapping\054 listening address and) Tj
+T*
+0 Tw
+(host firewall) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 142.4992 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(DEVELOPMENT VERSUS PRODUCTION) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 96.49921 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 32 Tm
+/F1-0 10 Tf
+14 TL
+0.772025 Tw
+(The simple Flask example is for demonstrating packaging\056 Production should use a robust application server\054) Tj
+T*
+0 Tw
+0.793223 Tw
+(TLS at the proxy or load balancer\054 persistent storage where required\054 secrets management\054 monitoring and a) Tj
+T*
+0 Tw
+(tested deployment strategy) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 51.02362 77.49921 cm
+q
+0.141176 0.294118 0.415686 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F2-0 10.4 Tf
+13 TL
+(APPLICATION TO THE RESULT PORTAL) Tj
+T*
+ET
+Q
+Q
+Q
+
+
+endstream
+endobj
+83 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+84 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+85 0 obj
+<<
+/Type /Page
+/Contents 86 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 87 0 R
+/F2 8 0 R
+/F3 10 0 R
+/F4 11 0 R
+/helv 12 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+86 0 obj
+<<
+/Length 8838
+>>
+stream
+q
+q
+
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F1 8 Tf 9.6 TL ET
+.501961 .501961 .501961 rg
+BT 1 0 0 1 174.8338 25.51181 Tm (CSA04 \226 Operating Systems \226 Assignment 5 | Ameeruddin | Page 20) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 768.7008 cm
+q
+.082353 .223529 .356863 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (B2 \226 DOCKER COMPOSE, B3 COMPARISON AND B4 DECISION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 744.7008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (Compose example \(app and database\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 568.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 163.8 Tm /F4 7.2 Tf 9 TL (services:) Tj T* (  portal:) Tj T* (    build: .) Tj T* (    ports:) Tj T* (      - "8000:8000") Tj T* (    cpus: "1.0") Tj T* (    mem_limit: 512m) Tj T* (    depends_on:) Tj T* (      - db) Tj T* (  db:) Tj T* (    image: postgres:16) Tj T* (    environment:) Tj T* (      POSTGRES_DB: results) Tj T* (      POSTGRES_USER: portaluser) Tj T* (      POSTGRES_PASSWORD: change-this-local-demo-password) Tj T* (    volumes:) Tj T* (      - dbdata:/var/lib/postgresql/data) Tj T* (volumes:) Tj T* (  dbdata:) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 522.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 31 Tm /F1 9.5 Tf 13.5 TL 1.421103 Tw (For a real submission, replace the demo password with a secret that is not committed to GitHub. Run docker) Tj T* 0 Tw -0.019228 Tw (compose up -d, docker compose ps, docker compose logs and docker compose down. Use docker compose down) Tj T* 0 Tw (-v only when intentionally deleting the database volume.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 501.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (B3 \226 deployment comparison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 70.86614 396.2008 cm
+q
+.866667 .905882 .941176 rg
+n 0 100 453.5433 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Measure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95.70866 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Bare Linux) Tj T* ET
+Q
+Q
+q
+1 0 0 1 214.7638 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (VM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336.6535 86 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Container) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Start-up time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95.70866 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Measure service start) Tj T* ET
+Q
+Q
+q
+1 0 0 1 214.7638 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Measure guest boot + app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336.6535 68 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Measure container + app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Memory) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95.70866 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Host/app footprint) Tj T* ET
+Q
+Q
+q
+1 0 0 1 214.7638 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Guest OS + app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336.6535 40 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (App and shared-kernel) Tj T* (overhead) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Disk/image size) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95.70866 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Installed files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 214.7638 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (VM disk image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336.6535 22 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Layered image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Throughput) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95.70866 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Run same test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 214.7638 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Same test in VM) Tj T* ET
+Q
+Q
+q
+1 0 0 1 336.6535 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Same test in container) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.45 w
+n 0 100 m 453.5433 100 l S
+n 0 0 m 453.5433 0 l S
+n 0 0 m 0 100 l S
+n 453.5433 0 m 453.5433 100 l S
+n 0 82 m 453.5433 82 l S
+n 0 64 m 453.5433 64 l S
+n 0 36 m 453.5433 36 l S
+n 0 18 m 453.5433 18 l S
+n 90.70866 0 m 90.70866 100 l S
+n 209.7638 0 m 209.7638 100 l S
+n 331.6535 0 m 331.6535 100 l S
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 391.2008 cm
+Q
+q
+1 0 0 1 57.02362 358.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.5 Tm /F1 9.5 Tf 13.5 TL .862714 Tw (Use a repeatable load test \(for example ab, wrk or hey\) and record the command, duration, request rate, errors) Tj T* 0 Tw (and latency. Do not compare runs with different request payloads or different resource limits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 337.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (B4 \226 capacity estimate and production decision) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 277.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL -0.023127 Tw (150,000 students over two hours equals 75,000 students per hour or about 20.83 students per second on average.) Tj T* 0 Tw 2.031109 Tw (The actual burst may be much higher because users arrive near the same time. If one application instance) Tj T* 0 Tw .177303 Tw (sustains R requests/second under the representative test and a safety factor S is selected, estimated replicas are:) Tj T* 0 Tw (N = ceiling\(peak request rate \367 \(R \327 S\)\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 217.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 5 46.8 Tm /F4 7.2 Tf 9 TL (Example only:) Tj T* (Assume measured instance capacity R = 50 req/s) Tj T* (Assume target peak = 500 req/s and safety factor S = 0.70) Tj T* (N = ceil\(500 / \(50 * 0.70\)\) = ceil\(14.286\) = 15 replicas) Tj T*  T* (Replace R and target peak with measured workload values.) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 157.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 44.5 Tm /F1 9.5 Tf 13.5 TL 1.774441 Tw (Production recommendation: hybrid deployment. Keep baseline capacity on the university's infrastructure, use) Tj T* 0 Tw .259079 Tw (cloud burst capacity for result day, put the application behind a load balancer, use managed or carefully protected) Tj T* 0 Tw .163953 Tw (database storage, monitor and test backups. A managed Kubernetes or container platform may reduce operations) Tj T* 0 Tw (if the university has suitable expertise; otherwise a simpler managed app platform may be safer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 136.2008 cm
+q
+.141176 .294118 .415686 rg
+BT 1 0 0 1 0 3 Tm /F2 12 Tf 15 TL (FINAL CONCLUSION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 62.70079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 58 Tm /F1 9.5 Tf 13.5 TL 3.764259 Tw (Linux, virtualisation and containers provide complementary tools. Linux offers efficient administration and) Tj T* 0 Tw 2.260696 Tw (automation; VMs isolate operating systems and consolidate servers; containers package the application and) Tj T* 0 Tw 1.44781 Tw (support fast replication; Kubernetes or a managed platform coordinates scaling and recovery. The final choice) Tj T* 0 Tw 3.802071 Tw (must be validated through measurements, security review, capacity testing, backup restoration and cost) Tj T* 0 Tw (comparison.) Tj T* ET
+Q
+Q
+ 
+
+
+Q
+
+
+q
+48 49.88977 500 92 re
+h
+1 1 1 rg f
+Q
+
+
+q
+48 45.88977 500 112 re
+h
+1 1 1 rg f
+Q
+
+
+q
+BT
+1 0 0 1 53 145.11377 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<46494e414c20434f4e434c5553494f4e>]TJ
+1 0 0 1 53 136.56017 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<4c696e75782c20564d7320616e6420636f6e7461696e65727320636f6d706c656d656e74206f6e6520616e6f746865723a204c696e757820737570706f72747320656666696369656e74206f7065726174696f6e732c20564d732069736f6c6174652067756573742073797374656d732c20636f6e7461696e657273>]TJ
+1 0 0 1 53 128.00658 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<7061636b616765206170707320666f72207265706c69636174696f6e2c20616e64206f726368657374726174696f6e2068656c7073207363616c696e6720616e64207265636f766572792e2056616c6964617465207468726f756768207265616c206d6561737572656d656e74732c207365637572697479207265766965772c206c6f6164>]TJ
+1 0 0 1 53 119.45297 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<746573747320616e64206261636b757020726573746f726174696f6e2e>]TJ
+1 0 0 1 53 110.89937 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<>]TJ
+1 0 0 1 53 102.34577 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<47495448554220434845434b4c495354>]TJ
+1 0 0 1 53 93.79217 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<5265706f7369746f72793a2043534130342d313931313236303237312d41737369676e6d656e74352e20496e636c756465207461736b20666f6c64657273207769746820636f64652c20736372697074732c20446f636b657266696c652c2059414d4c2c20696e707574732c206f75747075747320616e64>]TJ
+1 0 0 1 53 85.23857 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<73637265656e73686f74732e20524541444d453a206e616d652c207265676973746572206e756d6265722c204f532f746f6f6c2076657273696f6e732c20636f6d6d616e647320616e64206d6561737572656d656e74732e20436f6d6d69742070726f67726573736976656c793b207375626d697420746865>]TJ
+1 0 0 1 53 76.68497 Tm /helv 8.1 Tf 0 0 0 RG 0 0 0 rg [<776f726b696e67207265706f7369746f7279206c696e6b2e>]TJ
+ET
+Q
+
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+Q
+
+
+endstream
+endobj
+87 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 88
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000247 00000 n 
+0000000296 00000 n 
+0000000586 00000 n 
+0000006054 00000 n 
+0000006161 00000 n 
+0000006268 00000 n 
+0000006380 00000 n 
+0000006492 00000 n 
+0000006570 00000 n 
+0000006676 00000 n 
+0000006774 00000 n 
+0000007068 00000 n 
+0000014641 00000 n 
+0000014749 00000 n 
+0000014862 00000 n 
+0000015156 00000 n 
+0000022833 00000 n 
+0000022941 00000 n 
+0000023054 00000 n 
+0000023348 00000 n 
+0000030258 00000 n 
+0000030366 00000 n 
+0000030479 00000 n 
+0000030773 00000 n 
+0000037755 00000 n 
+0000037863 00000 n 
+0000037976 00000 n 
+0000038270 00000 n 
+0000046019 00000 n 
+0000046127 00000 n 
+0000046240 00000 n 
+0000046534 00000 n 
+0000053271 00000 n 
+0000053379 00000 n 
+0000053492 00000 n 
+0000053786 00000 n 
+0000061058 00000 n 
+0000061166 00000 n 
+0000061279 00000 n 
+0000061573 00000 n 
+0000067725 00000 n 
+0000067833 00000 n 
+0000067946 00000 n 
+0000068240 00000 n 
+0000075384 00000 n 
+0000075492 00000 n 
+0000075605 00000 n 
+0000075899 00000 n 
+0000082923 00000 n 
+0000083031 00000 n 
+0000083144 00000 n 
+0000083438 00000 n 
+0000090046 00000 n 
+0000090154 00000 n 
+0000090267 00000 n 
+0000090561 00000 n 
+0000098554 00000 n 
+0000098662 00000 n 
+0000098775 00000 n 
+0000099069 00000 n 
+0000106103 00000 n 
+0000106211 00000 n 
+0000106324 00000 n 
+0000106618 00000 n 
+0000112734 00000 n 
+0000112842 00000 n 
+0000112955 00000 n 
+0000113249 00000 n 
+0000119592 00000 n 
+0000119700 00000 n 
+0000119813 00000 n 
+0000120107 00000 n 
+0000125401 00000 n 
+0000125509 00000 n 
+0000125622 00000 n 
+0000125916 00000 n 
+0000131691 00000 n 
+0000131799 00000 n 
+0000131912 00000 n 
+0000132206 00000 n 
+0000137008 00000 n 
+0000137116 00000 n 
+0000137229 00000 n 
+0000137510 00000 n 
+0000146401 00000 n 
+trailer
+<<
+/Size 88
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+146509
+%%EOF
+3 1 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+ /AF [89 0 R] /Names << /EmbeddedFiles << /Names [(Content Credentials) 89 0 R] >> >> >>
+endobj
+88 0 obj
+<< /Length 24278 /Type /EmbeddedFile /Subtype /application#2Fc2pa >>
+stream
+  ^÷jumb   jumdc2pa  Ä  ™ 8õqc2pa   ^∞jumb   Gjumdc2ma  Ä  ™ 8õqurn:c2pa:e6df22f7-01bc-4d50-a41f-e68de74e2754   †jumb   )jumdc2as  Ä  ™ 8õqc2pa.assertions   	πjumb   #jumd@À2ªäHùß*÷ÙCic2pa.icon    bfdb image/svg+xml   	wbidb<svg width="716" height="716" viewBox="0 0 716 716" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M508.749 317.399C516.777 287.314 508.991 253.884 485.389 230.282C461.788 206.681 428.36 198.895 398.273 206.923C376.231 184.928 343.39 174.956 311.148 183.596C278.906 192.234 255.45 217.292 247.36 247.361C217.291 255.451 192.233 278.91 183.595 311.149C174.957 343.391 184.927 376.232 206.924 398.274C198.896 428.359 206.683 461.789 230.284 485.391C253.885 508.992 287.313 516.779 317.401 508.75C339.442 530.745 372.286 540.717 404.525 532.079C436.767 523.441 460.223 498.384 468.313 468.315C498.383 460.224 523.44 436.766 532.078 404.526C540.716 372.285 530.747 339.443 508.749 317.402V317.399ZM470.899 244.776C486.892 260.77 493.488 282.601 490.687 303.412L415.577 260.046C412.411 258.218 408.509 258.218 405.345 260.046L317.401 310.82V277.526C317.401 275.191 318.652 273.005 320.676 271.837L387.644 233.174C414.178 218.353 448.346 222.223 470.901 244.776H470.899ZM357.837 311.144L398.275 334.491V381.185L357.837 404.532L317.398 381.185V334.491L357.837 311.144ZM264.776 269.693C265.207 239.305 285.644 211.649 316.453 203.393C338.3 197.54 360.505 202.744 377.127 215.573L302.014 258.937C298.848 260.764 296.898 264.144 296.898 267.798V369.346L268.065 352.699C266.043 351.531 264.776 349.353 264.776 347.017V269.691V269.693ZM203.391 316.454C209.244 294.608 224.854 277.978 244.276 269.999V356.73C244.276 360.384 246.226 363.763 249.392 365.591L337.337 416.365L308.503 433.013C306.481 434.181 303.961 434.188 301.939 433.02L234.971 394.357C208.868 378.789 195.138 347.261 203.391 316.454ZM244.775 470.9C228.781 454.906 222.186 433.075 224.986 412.264L300.096 455.63C303.263 457.457 307.164 457.457 310.328 455.63L398.273 404.856V438.149C398.273 440.485 397.022 442.671 394.997 443.839L328.029 482.502C301.495 497.322 267.327 493.452 244.772 470.9H244.775ZM450.897 445.982C450.466 476.371 430.029 504.027 399.22 512.283C377.373 518.136 355.168 512.932 338.547 500.102L413.659 456.738C416.826 454.911 418.775 451.532 418.775 447.877V346.329L447.609 362.977C449.631 364.145 450.897 366.323 450.897 368.659V445.985V445.982ZM512.282 399.221C506.429 421.068 490.819 437.697 471.397 445.676V358.946C471.397 355.292 469.448 351.912 466.281 350.085L378.336 299.311L407.17 282.663C409.192 281.495 411.712 281.487 413.734 282.655L480.702 321.318C506.805 336.887 520.536 368.415 512.282 399.221Z" fill="black"/>
+</svg>
+  jumb   )jumdcbor  Ä  ™ 8õqc2pa.actions.v2    ﬂcbor¢gactionsÅ§factionlc2pa.createdqdigitalSourceTypexFhttp://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMediamsoftwareAgent¢dnameegpt-6gversionegpt-6dwhenx2026-11-21T07:54:21.623142ZrallActionsIncludedÙ   ¶jumb   (jumdcbor  Ä  ™ 8õqc2pa.hash.data    vcbor•jexclusionsÅ¢estart DYflength^÷dnamenjumbf manifestcalgfsha256dhashX ]Ç√iÂ úX€æö" kH˝¬Gñ$¿¶É#Déßcpad@  âjumb   'jumdc2cl  Ä  ™ 8õqc2pa.claim.v2   Zcbor¶jinstanceIDx,xmp:iid:02ce2514-8d6e-4279-bb2b-db292ffbff4etclaim_generator_info£dnamegChatGPTdicon¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„ÒkspecVersione2.2.0isignaturexMself#jumbf=/c2pa/urn:c2pa:e6df22f7-01bc-4d50-a41f-e68de74e2754/c2pa.signaturercreated_assertionsÉ¢curlx$self#jumbf=c2pa.assertions/c2pa.icondhashX u>=W1í≥®NÎL˚¡åt∑'w÷–6«e6„Ò¢curlx*self#jumbf=c2pa.assertions/c2pa.actions.v2dhashX ˚µçkﬁõ3	„SæÔOí›òæ°ß‘ÔÙÆ±(¢curlx)self#jumbf=c2pa.assertions/c2pa.hash.datadhashX O}>n”Äs≈l˜Ω≈-e∂Øä‰xQè˛%Kdhdc:titleiimage.pdfcalgfsha256  P8jumb   (jumdc2cs  Ä  ™ 8õqc2pa.signature   Pcbor“ÑYË¢8$!ÇYà0ÇÑ0Çl†•¸ÈpåÚÄ1ÓDds0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0260422155105Z270423155104Z0G10	UUS10U
+OpenAI OpCo, LLC10UOpenAI Media Service0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ù∫jLMóÍÅâ∂—æ^XNr°ôﬂiq|Â!#”Å¢5úL£J<Ôn+øÊdÆ◊ÑKi$ZcœÍv
+ê≤e€|<ç·˛¡3wØ'ﬁ; :¥cáòÕMúø¥3D™T07F∏˝öyDsWU£c|›¨X/ÊzÆﬁ•ò√ìNHZ¯‡|§íK’l∫ ¬*»íæu‘îgµW™jöm00,◊Uaåj“S∂ x^ECûNí£ÄÒØ[—≤Î˛ãÔ∫◊7	ï´d-ô…áö¯ø.–ÁcÄñöy†7ì6£5…H…,òcÈDõ5¨πßSlúhs»
+9ÃIÛ £Çg0Çc0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0o+c0a09+0Ü-http://crt-c2pa.ssl.com/SSL.com-C2PA-I-R1.cer0$+0Ühttp://ocsp-c2pa.ssl.com0U 00
++ÉË^0)U%"0 ++$
++ÉË^0UÛùM‘Àùr¯F
+vG•hOt0Uˇ¿0	+ÉË^
++ÉË^
+03	+ÉË^&$019bc403-5cd7-7669-afe6-fdb17177d4280	*ÜHÜ˜ Ç Ç8óle°7 Ò˘Ìt∫’¶[5ıglœ+fi@Õı¸“rVﬂ ï(Í¯fﬁBC=¯x†h(â≠µÓ¸ı2“å∏_ÁlÄnÎ[|ó[0Á.B∏∆pö˛˛ 	¨5F’†åIEÄ√∫íU«Zùo“Îÿyõñ:ºDê44}ÙA•3ó/.lQR
+m=I∞À«ÜXÃ‹Óû.È∆9∏3\ ⁄Ó W3T.p(J%)Oí|.“˙›g.zËPx9Q∫É:⁄à~ê#êíıbXöÂ¬®sÜû≈ÿqÈÔ\d{ëÓ7/vòxVdÁoB—}íºÖjomdÖÿˇ"ñÌπÔ≤–\Ñ}h]5[K±≈iHyÊhé†ƒaò:L¯¿$yÂ¶h‡Ô˝÷ê÷.-AduV_ìî∂°úä<∂¿ËmÛ≈CÁv,h§ÚÊÀãàïË{*r$Å=!∆cm/%Ä£ô[™)•˝GÍ·˜kÂ˚[P&m+°Ç]1ı›b®|2‹L«•,r0PÄWìÇ‚ËÆ≥ßØY4ÆrÔ*ùÆx¨‚3ÏSµ…ô“(®*7°N´¸Ã~Xõ'mE·¥*úΩ0W°1. .…‚»T€°íOæ$5ò˛/i‹∏M„ﬁ/Ëlı¡ä‚”˛rw”®+‘WóÆáÿ æì∂âYS0ÇO0Ç7†'+c»ÃM-õÑQrlÙú^2QÆﬁ0	*ÜHÜ˜ 0O1&0$USSL.com C2PA RSA Root CA 202510U
+SSL Corporation10	UUS0251222181730Z301221181730Z0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç À:¥Õ∏úÀ)V∏yß¯kˆ˘ÿèr√¶ò≠*A⁄a.GRΩtQæ]ÏzÇ∂¿˚˙Ë'•ãË˛bÛ`Ò_H ssï‰NnÃNz5ﬁX·◊Ç‹“GCwõﬂHàyü£9§YN^‡NGóÚuB◊v=∂§"‹Ì∆o‘rFå÷Q«µ∑zÚì˘#'’ÄPuäp†hÈÁºÑ(|ú*Í)©¿/˛…vFU∞/cÍ}ûÙ∞D§@ﬁ@6\DäTkWHˇªo§’Íé¬◊|ÿºŒiø† MìE;ô.y“œûü)ªFŸxc0ñ3Qú^ìm˙Â4JXx≥)l]|∏uï<ôw!{ÿ¥JÎ⁄Õ«
+÷…¢ﬁÆó≥∂Qñ⁄íõ√≤ªPƒ˛∂§Lï]-íjObÂ‡*˜i†ú’πì ⁄—ª^O∆Ø˘)L–…ÏÎÛ≤qP{v'hë˘Pà∏w5ÿÕ°·◊”)ÁJ∆áTY$¬g≤m	5€∫Œ∏F•‡ã⁄·ßüjŒ`“ƒ˜¡ﬁsyU‡p¥ÔÍÃ«˛vâNf
+ià-Ì√F¢*‰å‘úWF-Xb’ ®˙~¯¬ŸajÀ5]†ì£≤e®/ÌÔòÁ¸~∫HÙ™°q¸ìØÍßNsài’B¿˘ÑíÖOÀT≥=:¯›)ey Cûñ∏áXñ!Ô—ë{ £Ç&0Ç"0Uˇ0ˇ 0Uˇ0)U%"0 ++$
++ÉË^0U9=G‹óèØà{MsÕÂÓ§•*0U 00
++ÉË^0U#0Ä¸*Ju:Ä˙ôcìsWÏæì∞}√{0x+l0j0$+0Ühttp://ocsp-c2pa.ssl.com0B+0Ü6http://crt-c2pa.ssl.com/SSL.com-C2PA-Root-2025-RSA.cer0	*ÜHÜ˜ Ç Œ6˙>Ôñ6-éØUfˇ{+ kVıÀ≠Ω*Å≠•¶–M£>ì‰ìi’‰å®nÊ7T‚%úÏef(<3=¢ö¢ªÕgdJÁæt!°n√´&ƒ;,⁄Uπ˝GN‡çxõ7Éƒt;≈GaÔmAr§€]CS…ñNÂ‡:ﬂ®›.—ØXó÷ÁÙ_r#<kœΩ9´åì®èßvY>·íı˜Ÿ˚Fb´nn‘àF†≥/*j_•N⁄¯‘¸ÃŸ£<©wE
+¡˘òπ9ÀÃ°q¿*Çq”‰ˆ%‚Q!m÷ﬂ‰SçoJ}é^¿∫’wy!ÅzŒÌ˜õé∂≤äBVùèkA*˛kúãÓ£(œ_ÛÈ–d÷Ó¬âKÎíœıØ¬'M∏ë°7%ôÊ˝Ä‹Ùº«7{æ¥-gX/Á√≥ãqÂDz0∂•≤u>[#~;”T¶:π«Ã3’j5zÅv/˛W⁄i¯>?ÔTèã{F√cû˙Ìƒ/pÑ+ˆVÇÙßÀ$◊l^${:Ω©X;i≥úè“ptˇãn&ª√´E«SñúGµ∆F´^ı¸àãh£5Â|jïeµ´Îπˇ∫∏‡õJG≤ŒÏ/â}ÓØúMƒ…Œı2=è˜&4˛"ãzÌ˘^^g_Q[€$V˚—Y°∑ﬁöf	∂—Ü.˙}~ïyõDf|6Öˆı£gsigTst2°itstTokensÅ°cvalYä0ÇÜ	*ÜHÜ˜†Çw0Çs10	`ÜHe 0ÅÜ*ÜHÜ˜	†wu0s
++Éø0010	`ÜHe  Ì»◊Zxé:±Êy¿4;†`*V(z˚l¥:”uŸüx›,À¬Çí20261121075445.396667Z0Ä-eàÌ¿¢ﬂÕ†Çf0Çˆ0Ç^†a€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ 0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0260408174626Z370709174626Z0u10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Leaf0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ Í ≈≠î˝˝'ü«xßa ˇ)a*˚°àÕ_®¢óùâ/ãë»º∞ñê=UÇ¡ñé6j≠âiËê€,D2É®
+ÕwÂ5ËÓ®d[˛∏‡éùÁ °(√5›ß7È"˜	Móö¥Ñs¿.|©PG(†¥i∞á)zY˛5B˘ŸiRJ 7ÚhÃÒ-∑Çñ KF\=§Ü∏KEf8¢NM' ï∫uÃNájüt√ $_ƒ~\Æ˛ÛïÌ ëﬂ<ıÜõ*^÷–›…˙»M√…ÑZI,‰8s`R∏LÓ∆Û∑∂ÿ›j©Œ ∫]÷ƒ\5dÚ#S?bée]p+‘…k	ÅERËWÌZF]⁄]vú%yhÉQ§òÑuëròUˇÿ„Cb±Ìig'Aº≈èÚj+ÉIË·-4ª9ØgΩ¥ï»≤ΩEgÕràî_UK,≠ØÌ•Ù$Øw>ÉädQèëå9ñK∞=Æ˙ô°>å=æ6°.ıcµ £x0v0Uˇ0 0Uˇ¿0U%ˇ0
++0U§'TÇ¢äÄ{=≈ÜÕ?pŸ¬ÉôQx0U#0ÄÚ∞«T=#CÖ‹ s–rÄ=∏®0	*ÜHÜ˜ ÇÅ  ˚$OA¿¿ºò≤2 ç ôH5OƒFV~ß>?∂•#˘*H>‡QùE@x¡ªÉNìP…õ'ñhﬂMŒÚˆ“y´ÔÍ¡⁄?ıòYÊpÕâÙÓGã™ÀÏˇå~·FÿëÊú∏‰4Fˇa“x¯}89„RÌ_fËs¿ r;‰®´éÜ*£7!˘;ﬂ{\TÿL«j*KœCt`Äs£…—wØá©˝µ±Ñjnøà*Œö°ö´¢ûÇH7≈cQó€R|og…iB’œı˚≠^ãê‚‡y<.Éjû•Ë%AèÖÌ‰¡†:ç˛ùRPÔáﬁ·dÕU˘! ﬂ∂)Ôü'n—∫4F´J"OÁbw›E#›a-¬1)èƒπ~y´¥W‘¡Ïœ·\{eI∞ÎM´§«'@N¶¥µèœ|√¥Cßv”^0cÓ®Æ5(td´Z5„[/:>N
+a÷0MCõˇN.∆!π>:, W0ujédK¢–	—◊†g&Amg¯pv∏%&V˘ë&'√KI0Ç~0Çf†ç ∆≈≈⁄∞ºÒNï•Íº0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174626Z21260409174626Z0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CA0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ âº‘π‚»°æaªﬁ<df~ßæúm”©0&<Ù‡k 9ﬂï4Ì©¢eH€7Ü2ÉéÃ
+J†¿Û4l†¿òÕ+ü•ÙÀ|Ÿ&ﬁ~…M¢Ôc[ëÊˆY®“˙N˘Ÿ8+ZÕ`ZòÅò®◊S∆„÷.H¨CW	ÈîÚG˘lEä`∑˜Æ/^¢5NÖ8Öiü4ù–MÿC=Õ4m¸cì¸”pªJËvËjNfI†Ì¸¯æÔö∑®w¨Ô∑8Ãπ‘*3ƒv÷@wÀ˛«]-@”ﬁã<¿÷@AôÀî?,} kR¸û P∑	GE·#U˙±OoTòïÙ}∫¯h·"z‹äëCã∂.C±b†æ $é.Ôø§—MË∏?1œ&=≈ PÍÚŸ$ dÌ’sû.px™ﬁV<˘‘Ä¢Ë≠Øˆ˚®£\Àh´D€0wÚƒ4tkUm∆á˚Ú2<ûqE˜ÏP˚˛÷1&ª–ƒMa‚B€Ø√+n_+Ê‚∞Ôç\DÕ¿s}è¢ÈΩmÇº%eÑ0iÌ £{0y0Uˇ0ˇ 0Uˇ0U%0
++0UÚ∞«T=#CÖ‹ s–rÄ=∏®0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç íÏ7\ﬁlÎd⁄Æ°	0rÆ‹rı;ºz=÷∆·/ˆÉ3}ËW@NLô™k‘ôŸã€k÷L¯ –Y3”°†8\#àD$˚á·ˆì'º°ÌL_g]ˇ5´1“Ï{‘@C7O¬Ñú∫d»∞¢~ö6¯·–Ç≥PC≤‡UΩÄî»YRNJtﬁ]«EXõ∑˙0™;‹Gº’.,π8c,yZ∑›U≠=BﬂàœÒh˛s ‘Z∑ﬁ$óë¿Ág˛‹¶
+Û•F≥QœçØ_„»∏@∆Ω„˘÷Kq–d]Âd¬K¿^w—=«[ûœ{˝îîÁKQ⁄˚dÙ´5îÒˆæ~+›≤ö=P›P√ñdém´sü(;w–óÌoEO±3._FÎÉ∂©aº◊ÇÆ¯Äo¬„i0Êm|:Dí+ò-Ø‹4¡æ•*HÁá»ﬁ8µ3 „ÑPpÒ≤KﬁçOˆë‹_Ö˙ÒÊ—◊ ßÓ¥üˆ!x)Å„pXwÜ§:KóÉFË⁄¬jv…©À!Eæe±†Ü.ÄºYKMõCm¥◊Ñ‡¸’»aêCéjù√Ò!<Ñ]˛;÷ÿ#9E_q˙2˝†ÄïDµO Â√t˝‚NárÜÙQáΩ‘µ+5lí§;kjù∫˝¿;úv¬’9I⁄„î>Pj◊L‚âaùÔÎœ≈√@npz80ÇÊ0ÇŒ†P;lâå$3,è˜Oé˚}ÇÏ0	*ÜHÜ˜ 0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0 260408174625Z21260409174625Z0x10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Root CA0Ç"0	*ÜHÜ˜ Ç 0Ç
+Ç ˆíÈ“∫≠û·¨u®Vÿ™±≥jí_ñyıí∑-$¯ø¿Ø`æ¡öÕyö‹lö˛6ö¡ò§?‰,ù∫••Ps≥
+¬˘ÛƒI/xΩ“ÏºÁ?Ùõ—Ú†a¢,â% Q˘%ú“∆/ÙâƒA˛&”m5ÕÏª5`@®ÖQæˆÓêòÒ*ÿùzkjŸ.ŸcÛÂ\)≈Ü"¡ähÕÎ8û©Pñ[#C˚8ˇB|;:°Q/%…H‹1ˇPrÓ|°wÕoÅaÛ?ønË“±¶6‰k2˚˛w®^õ\››1êLéeˇÅÀAŒ(1S CŒHn}÷d≥)‰¥.:∑TZrVWÛ®j}ÔÊa›e»H	Iô2t
+¢Ã›ì S¨#ΩÇÖ ±ÔæÌ°w Ó:F3¢ûÏØÈ1f¥fo≤âì†~ï!ŒA¯^éÈÕπ¿’3]x––'1œP0rs⁄j¬¿ìœ≠‹dáˆ˚Nàvı>Ôˇí,ôw.ˆ‹ò∂ù	:˝Ù	«è_ZÈ~H	+µäÉÚ[<,Øë¢ùA∑Rh—ø∞¿⁄O`ΩÓ)™Ìáçq\(åçà£%cEÿ¸{aèlFT;\…∞ÇØÉ»±#?ü[Ó¢◊Tµ*SÆªÖ€¶˙óûÏÑârÛz@…∂ÖXG[Ò$a9¢Lﬁÿ∆®"Úûø[L,À £f0d0Uˇ0ˇ0Uˇ0UX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0U#0ÄX¬@†<Gv+®Ên®ëñéñ»∑Ÿ‰0	*ÜHÜ˜ Ç X¯ÅëòÚla˛»Ü÷[Ñ¶÷æ∏¶]]IÀ∏°)Õ-ù∏X˘Ñâ=<¯o’j¥*¢UígÅô^µT˚öFÄ„Q S¿¡àWﬁÔÇU~„Ù}Î&¸Éˇ!®¡¨ﬁ€ì´Õ–0v:ìùŒ™g9.Ätﬂm~v/ÈÍPAã8=lÂ‡>Ó/€dT6^æbE∂—!¥Ä<åÎ⁄ú÷J©’Te[k—X~¿IáÎÎK_í;î◊öÜˆ°YŒG8¨√∞td—¿R;°±{(k·ió¯(;'ˇÆ§û˜eÀ†ÙÍπΩîŒD‚ò±
+HhÓU©!•`è˛ ÷}—{Ü úÛ®x–∆⁄@.»Å\b®*¡˚VÁyéØÏÂ€”p˛FÃc®dÒ<ÈØ•dº^øÖ-∞Œ„π”§◊RªpãÜù˚.ø
+ˆ“U+#B+C\Ï°Ça?œqÌ∞˜óÈ‰À¬<¸¨w∑∂‹ ¡LÈâ≤≤/√~ídúµÑﬁÃñ˝â∞KµC}“È≠Ü˝Ÿ-üΩ Ó¿¥GV#|HëNgâ {b¡…^UÒˆ∆Q#WoÔáæ Fyæî±» (ùïäà&UfRÔŸK∫®ZÈ¬,≠ü√\BÛ°ı'dyqå
+Zû˝π˘Eyp·jµ7ñéX˝EøT%åÉ=Ÿ&3#–Xw¶∏1Çh0Çd0Åì0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	`ÜHe †Ç%0	*ÜHÜ˜	1*ÜHÜ˜	0/	*ÜHÜ˜	1" "«CË≥z§X‹∏AlÕò´ì2#s∂Q°'ˇ-¬ê0Å’*ÜHÜ˜	/1Å≈0Å¬0Åø0Åº ΩOπ≤êLÅ6gànÔA·m˛Ÿ"ùø[íJ–¢ƒ`F"z0Åó0§}0{10	UUS10	UCA10USan Francisco10U
+OpenAI OpCo, LLC10
+UTSA10UOpenAI TSA Issuing CAa€F(2äåçJ∑ø˛`„l?q∑0	*ÜHÜ˜ ÇÄ\}°S‹("ÅP˜±ÀølP˛p*~‘íÆÌryÆ-@ê/ıS⁄ l˛2õ˛∞{pÌ	ÛÍ∑ezYõ¥%a§≠Ü¢3bïüÏú∏∞´ò71\+Éá ß÷~eVÉ¢¬“úJ-Å∫uŒÜvcÿ+_‘7.@™^w2æ ∂ô‘—ñ`ãiı‘PÏÄñ«7k˙‘Bö√¶=Ê√<#2""∂‘ÛØ˘÷ R˚¨çOw≠zØu 	1kV¨x|@√Ωtw∂É˜á°Ω<á©|˚[]‘àYãâS0ïœÉÎ…À∫˜yπó+◊L	!«ÇØ‡ÂÇ$Ë˚∫%–ƒùõ˙∑ÙU˜kÎ%«'Kï@Øÿs/$	ÈπA∏º sÌÿÖ`ît#<çÿ˝èD‡BJ[‘#%û~Ó9:¥£o &-Õ>M4≠ˆ<√ƒ æ˚ÉÀ™¡pl<t“ Sﬂüb‰;+à«ßhÓF∆d7óõí.Ÿ
+Œ67d"1Ïî/˝ÔerVals°hocspValsÅY◊0Ç”
+ †ÇÃ0Ç»	+0Çπ0Çµ0ÅÈ¢Àcól‚ù≠‡-e&¶:tiô20261121064255Z0Åò0Åï0I0	+ ﬂÇ7S^Sÿ3±‡=$5ÒuÊ·
+9=G‹óèØà{MsÕÂÓ§•*•¸ÈpåÚÄ1ÓDdsÄ 20261121064255Z†20261128064254Z°"0 0	+020161123064255Z°#0!0	+0¡∆%Ë%í˙©._(⁄ù„0	*ÜHÜ˜ ÇÅ Üy1R—g:æ-g@∞„ÏòKaUäsåÆL˛UŒ˙l€\HYØﬂŒzﬁÆGäÅiæüj¡Ì_ÒBp‘Ùò®õù≈˙¡Ê4åyµ˝CaD›dÔxπ’ıOdP∫cò™˙ÌDAÍ÷Y*tINÛ0±A˜[∑¬Ôˆ_¶øöù™0}£≠äJòπñ0;ô¨t™º‰å†Ûdø?j!"¥Ù˝ˆ%Ì; pF⁄SﬁÉñ«óg©ã7›ƒÁÁ{ƒ∞-°]≥(‹“·ÿÀ6#µ<µm%t!ûÉó›ƒ∂∞TéNáC•∏vox8`O›D+"îv´/W¿~ZÙJa”Kø›ÙC@
+ËÀLî3qØx’uØInçR÷°gaÍpK≠û"ÚIræUF˛5)Ω£o≥q•È∫§≤æA‘€µ©ˇö{ôs¨ô˝/Açºn≤¡+ß…Õí±¸év£aP≠	ŸœPs=ØíÛ†ˇ◊µªÕüñm±xﬁpd§O›?˝¯™'à†Ç10Ç-0Ç)0Ç†97«k˜”!òS§¢°îR/0	*ÜHÜ˜ 0J1!0USSL.com C2PA ICA R1 202510U
+SSL Corporation10	UUS0261104111802Z271104111801Z0M10	UUS10U
+SSl Corp1+0)U"SSL.com C2PA ICA R1 OCSP Responder0Ç¢0	*ÜHÜ˜ Çè 0ÇäÇÅ ≤›W §¢∫øºÇ	≤Ï~ö|j>˝&ùˆ#zdÍµ9´3±ÀùüüLK≥/„æÁ}VŒµXl°/È@d¸·∞ıuî€ßæjH*àV#ïMJ˙ö,M/µp˜é&ÆR⁄8Ê<∫<o9î‡£ShoñyC]ÑÙ†9·Jìp¨ÖÜΩµ?°Æìi_⁄"]iÈ7• 5æk©´g¯  5JD?y¨JtyøüSj±øÏ∏*—G¨ø±ªÅhïHf"c9‹Ï⁄ÀrŸ√◊IÛËÌG.VòÅ~œÔÀÛóN¶zÊQÛm‡bÆ‘éê·Eúˆ∆GËÈâ„W„Ä2JTååy4jµ≠î.ã»¿¬§Üáá¿•_ÇÖ9hˇıÙòÀY†¬¨:ùïà"fn,_ÀAqÒY4≤88…˜Åˇ,GQ( •ö H±¥J=Cà ¡?ˆU"ƒÚ£Y˜≤÷ ˘dK˝ƒ®N4°^◊aÂ‡m¶πiõE°ß‘èH≥≈æ¡õ £Åá0ÅÑ0Uˇ0 0U#0Ä9=G‹óèØà{MsÕÂÓ§•*0	+0 0U%0
++	0UÀcól‚ù≠‡-e&¶:tiô0UˇÄ0	*ÜHÜ˜ Ç 
+r—⁄Z>t["_© /˚Ü2º&Í≈x“F}p91‹ádcwÏÜûÇ%z—æ√«∏ÆL“FåJÍ”•øØÅ@–Ò˝$~tñÜòâ; ﬁc˚'ÙsqH“PõÃhæÓÁmW'°Ÿñ˘ƒ@ÜÉ›ª~ÇÃ8–¥ñ»±rÇ@`åöÙq“Vòä
+å°+L8 Ö™ΩïöæﬁáÛ{ºa<f.√**(<uI\√ãV¨%∂3«!'y(’?ypπNŸÑ.ûÌu∞ƒ	‘Ó˙|Êgkñ€M†F	H√	Ô4—8%v»z@É∫a¸|Éº‚,„‚Yû∞VÖ6˝˘Î¢!ká-â3("Ö3zñWq\Aπo¬dFÈ[Ü“>ç~Ù˝}ÃîA÷™50ÃM"zÓÖÚÆ#ÿ€`ÉÏπÙ†KîÏ	Ú=S“ømjåˇø»÷∏Íê<UmiÓ¨kPIÿe¬⁄/ÚaË9í‡;O“ÒﬂΩ“
+∏ã«ïtçPogZÒ∑f}∆ÿ=®/]êvä∞Ü<â¢6%ß5,®$ø–Q~·≈M”$R>•≠ﬂ¢¯gÓÓ˝˙ôíÛ:˛i(ÙeI÷`_˚ ◊‡ËPﬁÅ<	fÄ/à
+'U¥˚¶û*xW˘CÜ'Bx˛â◊≈Ï=.Ç¸eôkZYBÉÒ#Ü”≠≠%&hp¡‘ÿ˚'®ªLÏ¶ƒ∏5∑‹ïcpadY&v                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      ˆY Ëp!äc8àãòYûxQœ∫Yb◊afOuQ4ZË‡ˆ£#Chó#_.º˛Î≠v√ %»Å68D˝¶à6Dp∂·b≥îKÆgha∂⁄È–ØIÆ’ˆôYpÕb-èïöêƒª!€v¥oœABDñùòmÑÅï∞dvüeﬂF}\ ö(+‘ƒeöCÛGíÓ«€eΩFÇ7…‰1$—Œdåzaaã‡œV°Ÿ,†/áÿHøÀG6Ú„àDË]£ã±}È⁄VkÚ®ÆDı%œÕõ@b˜4°ù ∏Øìn â;+rú†Im{≈%J£"gLÒ•dπ ‹ºZ¸U iÄ=X
+endstream
+endobj
+89 0 obj
+<< /AFRelationship /C2PA_Manifest /Desc (Content Credentials) /F (Content Credentials) /EF << /F 88 0 R >> /Subtype (application/c2pa) /Type /Filespec /UF (Content Credentials) >>
+endobj
+xref
+3 1
+0000148349 00001 n 
+88 2
+0000148484 00000 n 
+0000172865 00000 n 
+trailer
+<< /Size 90 /Root 3 1 R /Prev 146509 >>
+startxref
+173061
+%%EOF
